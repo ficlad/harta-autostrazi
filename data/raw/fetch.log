@@ -1,7 +1,4 @@
 CESTRIN: 142 obiecte
-Overpass eșuat: https://overpass-api.de/api/interpreter 502
-Overpass eșuat: https://overpass.kumi.systems/api/interpreter 502
-Overpass eșuat: https://overpass.private.coffee/api/interpreter 504
-Eroare OSM: https://overpass.private.coffee/api/interpreter 504
-Geometrie drumuri legate: 4187 + 1755 drumuri mari vecine
-Noduri: 5679 bretele, 385 ieșiri, 5539 drumuri legate
+OSM: 9881 segmente de la https://overpass-api.de/api/interpreter
+Geometrie drumuri legate: 4200 + 1754 drumuri mari vecine
+Noduri: 5682 bretele, 385 ieșiri, 5552 drumuri legate
