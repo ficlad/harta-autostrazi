@@ -3,11 +3,10 @@
 const P130 = r => 'https://www.130km.ro/' + r;
 const SEGMENTS = [
 // ---------- A0
-{id:'a0-l1',road:'A0',name:'A0 Nord lot 1: DJ601 – DN1',status:'c',km:17.5,term:'aprilie 2027 (circa 10 km, cu ieșiri la DN1A și DN7, la începutul lui decembrie 2026)',note:'Constructorul (20 nov.): circa 10 km între DN1, DN1A și DN7 ar urma să fie deschiși la începutul lui decembrie; restul spre A1 până în aprilie 2027.',src:P130('a0.html'),pts:[[44.43,25.93],[44.50,25.96],[44.56,26.01],[44.59,26.05]]},
+{id:'a0-l1',road:'A0',name:'A0 Nord lot 1: DJ601 – DN1',status:'c',km:17.5,term:'aprilie 2027 (circa 10 km DN1 – DN1A – DN7 după recepția din 10–14 decembrie)',note:'Recepția parțială a circa 10 km (Corbeanca/DN1 – DN1A – DN7) e programată pe 10–14 decembrie, apoi CNAIR decide deschiderea; restul de 7 km spre A1 în aprilie 2027.',src:P130('a0.html'),pts:[[44.43,25.93],[44.50,25.96],[44.56,26.01],[44.59,26.05]]},
 // ---------- A1
 {id:'a1-s2',road:'A1',name:'A1 Sibiu–Pitești secț. 2: Boița – Cornetu',status:'c',km:31.3,term:'2030',note:'A1 Sibiu–Boița e închisă 5 oct. – 19 dec. 2026 pentru lucrări în nodul Boița.',src:P130('a1.html'),pts:[[45.63,24.26],[45.55,24.27],[45.48,24.28],[45.42,24.31]]},
 {id:'a1-s3',road:'A1',name:'A1 Sibiu–Pitești secț. 3: Cornetu – Tigveni',status:'c',km:37.9,term:'2030',src:P130('a1.html'),pts:[[45.42,24.31],[45.35,24.38],[45.26,24.48],[45.17,24.58]]},
-{id:'a1-s4',road:'A1',name:'A1 Sibiu–Pitești secț. 4: Tigveni – Curtea de Argeș',status:'c',km:9.9,term:'3 decembrie 2026 (anunțat, nesigur; contract: februarie 2027)',note:'CNAIR anunță deschiderea pe 3 decembrie, cu o echipă provizorie în tunelul Momaia; Guvernul a aprobat pe 20 nov. angajarea personalului.',src:P130('a1.html'),pts:[[45.17,24.58],[45.14,24.68]]},
 {id:'a1-ld2',road:'A1',name:'A1 Lugoj–Deva lot 2: Margina – Holdea',status:'c',km:13.5,term:'S1 2027',src:P130('a1.html'),pts:[[45.85,22.27],[45.88,22.35],[45.89,22.43]]},
 // ---------- A3
 {id:'a3-nm',road:'A3',name:'A3 Nădășelu – Mihăiești',status:'c',km:16.8,term:'final 2026 (țintă MT)',note:'Lucrări la 99,2%; deschiderea depinde de viaductele Mihăiești și Topa Mică.',src:P130('a3.html'),pts:[[46.84,23.36],[46.89,23.32],[46.93,23.29]]},
@@ -15,8 +14,8 @@ const SEGMENTS = [
 {id:'a3-mz',road:'A3',name:'A3 Mihăiești – Zimbor',status:'c',km:13.3,term:'final 2026 (țintă MT)',note:'Lucrări la 99,2%; deschiderea depinde de viaductele Mihăiești și Topa Mică.',src:P130('a3.html'),pts:[[46.95,23.285],[46.98,23.28],[47.00,23.27]]},
 {id:'a3-pz',road:'A3',name:'A3 Poarta Sălajului – Zalău',status:'c',km:15.1,term:'2031',note:'Include tunelul Meseș (2,9 km).',src:P130('a3.html'),pts:[[47.07,23.20],[47.12,23.13],[47.17,23.06]]},
 {id:'a3-zn',road:'A3',name:'A3 Zalău – Nușfalău',status:'c',km:25.8,term:'2031',src:P130('a3.html'),pts:[[47.17,23.06],[47.19,22.90],[47.20,22.70]]},
-{id:'a3-sc',road:'A3',name:'A3 Suplacu de Barcău – Chiribiș',status:'c',km:26.4,term:'decembrie 2026',note:'Deschidere estimată în a doua jumătate a lunii decembrie (data de 1 decembrie nu mai e confirmată).',src:P130('a3.html'),pts:[[47.25,22.52],[47.24,22.40],[47.22,22.22]]},
-{id:'a3-cb',road:'A3',name:'A3 Chiribiș – Biharia',status:'c',km:28.9,term:'decembrie 2026 (țintă; contract mai 2027)',src:P130('a3.html'),pts:[[47.22,22.22],[47.19,22.08],[47.15,21.92]]},
+{id:'a3-sc',road:'A3',name:'A3 Suplacu de Barcău – Chiribiș',status:'c',km:26.4,term:'decembrie 2026',note:'Surse din CNAIR și minister indică deschiderea pe 15–16 decembrie; data oficială nu e anunțată încă.',src:P130('a3.html'),pts:[[47.25,22.52],[47.24,22.40],[47.22,22.22]]},
+{id:'a3-cb',road:'A3',name:'A3 Chiribiș – Biharia',status:'c',km:28.9,term:'decembrie 2026 (țintă; contract mai 2027)',note:'Pro Infrastructură (4 dec.) estimează deschiderea abia în primăvara 2027; CNIR nu a anunțat o dată.',src:P130('a3.html'),pts:[[47.22,22.22],[47.19,22.08],[47.15,21.92]]},
 // ---------- A4
 {id:'a4-tech',road:'A4',name:'A4 Alternativa Techirghiol: Constanța Sud – Olimp',status:'t',km:30.6,term:'în licitare',owner:'CNIR',note:'Licitația e derulată tot de CNAIR (transferul la CNIR suspendat în instanță); fără câștigător.',src:P130('a4.html'),q:'autostrada A4 Alternativa Techirghiol licitatie',pts:[[44.10,28.60],[44.00,28.57],[43.92,28.58],[43.87,28.60]]},
 // ---------- A6
@@ -25,9 +24,9 @@ const SEGMENTS = [
 {id:'a6-l3',road:'A6',name:'A6 lot 3: Beharca – Filiași',status:'t',km:21.7,term:'în licitare',owner:'CNAIR',src:P130('a6.html'),q:'autostrada Craiova Filiasi lot 3 licitatie',pts:[[44.45,23.64],[44.50,23.57],[44.55,23.51]]},
 {id:'a6-l4',road:'A6',name:'A6 lot 4: Filiași – Bibești (drum expres)',status:'t',km:22.9,term:'în licitare',owner:'CNAIR',src:P130('a6.html'),q:'drum expres Filiasi Targu Jiu lot 4 licitatie',pts:[[44.55,23.51],[44.65,23.48],[44.78,23.45]]},
 {id:'a6-l5',road:'A6',name:'A6 lot 5: Bibești – Târgu Cărbunești (drum expres)',status:'t',km:21.5,term:'în licitare',owner:'CNAIR',src:P130('a6.html'),q:'drum expres Filiasi Targu Jiu lot 5 licitatie',pts:[[44.78,23.45],[44.87,23.49],[44.95,23.51]]},
-{id:'a6-l6',road:'A6',name:'A6 lot 6: Târgu Cărbunești – Centura Târgu Jiu',status:'t',km:19.3,term:'câștigător desemnat, fără contract',owner:'CNAIR',src:P130('a6.html'),q:'drum expres Targu Carbunesti Targu Jiu lot 6',pts:[[44.95,23.51],[45.00,23.42],[45.03,23.33]]},
+{id:'a6-l6',road:'A6',name:'A6 lot 6: Târgu Cărbunești – Centura Târgu Jiu',status:'t',km:19.3,term:'câștigător desemnat, fără contract',owner:'CNAIR',note:'CNSC a respins (10 nov.) contestația Concelex, care s-a adresat Curții de Apel; termen pe 17 dec. Finanțarea nu e aprobată.',src:P130('a6.html'),q:'drum expres Targu Carbunesti Targu Jiu lot 6',pts:[[44.95,23.51],[45.00,23.42],[45.03,23.33]]},
 // ---------- A7
-{id:'a7-bp1',road:'A7',name:'A7 Bacău–Pașcani lot 1: Săucești – Trifești',status:'c',km:30.3,term:'decembrie 2026 (țintă, Bacău – Roman Sud)',note:'Ministerul și CNAIR țintesc deschiderea tronsonului Bacău – Roman Sud (30 km) în jurul datei de 20 decembrie, dacă vremea permite.',src:P130('a7.html'),pts:[[46.62,26.93],[46.75,26.90],[46.87,26.86],[46.97,26.83]]},
+{id:'a7-bp1',road:'A7',name:'A7 Bacău–Pașcani lot 1: Săucești – Trifești',status:'c',km:30.3,term:'22 decembrie 2026 (termen MT, Bacău – Roman Sud)',note:'Ministerul Transporturilor (dec.) menține termenul de 22 decembrie pentru tronsonul Bacău – Roman Sud (30 km), dacă vremea permite recepția.',src:P130('a7.html'),pts:[[46.62,26.93],[46.75,26.90],[46.87,26.86],[46.97,26.83]]},
 {id:'a7-bp2',road:'A7',name:'A7 Bacău–Pașcani lot 2: Trifești – Gherăiești',status:'c',km:19.0,term:'2027',note:'Termenul contractual (10 oct. 2026) a fost depășit.',src:P130('a7.html'),pts:[[46.97,26.83],[47.02,26.87],[47.06,26.90]]},
 {id:'a7-bp3',road:'A7',name:'A7 Bacău–Pașcani lot 3: Mircești – Pașcani',status:'c',km:28.1,term:'2027',src:P130('a7.html'),pts:[[47.06,26.90],[47.12,26.84],[47.19,26.77],[47.25,26.72]]},
 {id:'a7-ps1',road:'A7',name:'A7 Pașcani–Suceava lot 1: Pașcani – Roșcani',status:'c',km:33.0,term:'2028',src:P130('a7.html'),pts:[[47.25,26.72],[47.35,26.62],[47.45,26.53]]},
@@ -91,6 +90,7 @@ const OPEN = [
  ['A0',[[44.59,26.05],[44.57,26.15],[44.53,26.24]]],
  ['A0',[[44.53,26.24],[44.49,26.27],[44.44,26.28]],'a0-l3'], // deschis 04.11.2026
  ['A0',[[44.44,26.28],[44.40,26.27]],'a0-l4'], // deschis 04.11.2026
+ ['A1',[[45.17,24.58],[45.14,24.68]],'a1-s4'], // deschis 03.12.2026
  ['DEx16',[[47.11,21.81],[47.01,21.93]]],
 ];
 
