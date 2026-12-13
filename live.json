@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-12T20:07:13.185Z",
- "summary": "4 filmări noi, 9 știri noi, 5 grade de execuție actualizate",
+ "lastRun": "2026-12-13T19:31:17.865Z",
+ "summary": "2 filmări noi, 2 știri noi, 5 grade de execuție actualizate",
  "lots": {
   "a0-l1": {
    "videos": [
@@ -67,7 +67,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 90,
     "q": "",
@@ -128,15 +128,15 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejBLS0ZEdTFEN0tQX2FUaWVoN3laZk1FVVV3N3hoVWZzc2dnUmt3eTFtQzFtWXc2eVpvdDZnSWV4X0NLWHBFVU9RQmJoaEdCMzNkOUx3Zy1IanBDTDlEdldKM3k1ckVvN3B5YWxNTXJrdHhtWVNPaHJ2VUZPdnpPNUtES0JrYVB5UmZ4XzRLZEp0cnpvMVhYd3RiWUhOdzAwb2JoMzVSZE52UUlrc3BRS3BJUkpIUEVmQ0ZRMHBJaTI5am5tQm1XWldDdw?oc=5",
+     "t": "Se lucrează și noaptea pe A1 Sibiu–Pitești. 900 de muncitori și 220 de utilaje, mobilizate la Boița–Cornetu",
+     "s": "City FM Sibiu",
+     "d": "2026-12-11"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXhXaXpLaE1EUVF4WmpVeXNQMlpyaTI2T2VTS092WXl4MGRBY2ktRjdoQkFPMFNRZ3ZPM0VXS1JQa192Z3lhd1djOVdWZTlDTEpBd05EOThLeG8xOTc5dGQwdC02akUwQ1FqYXhBQ3VzMjFJZW94QUlIUFhYZ0tTdGVpOHFZMVNGdlhLMG85UU5IdDU0NTc3ZEFfUXRaTVBQcXVsVlR1M3lwUVJXTHJwaVlXU3BiUFBZTDVfNGVn?oc=5",
      "t": "Autostrada A1: Sectiunea Boita – Cornetu a primit autorizatie de construire pentru intreg traseul",
      "s": "ARENA Constructiilor",
-     "d": "2026-12-10"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdnRCV3FpOGF6YmRnQjhhY1J1ak5ZZHlRYnFqOGV4MVA1OFBjMEZzNUZWTjRxT0lJNGdsa0J2bVNpN0hzRjBVVjFzVlh5N0hEbzhWM1RaMXc4OG1yZmFYUFhsQVdOeTZ3YWRpLUVLdWhrQVlaWlNnNTdFREphUU40RXBRd29uVV9mUi1uRnZMbEtqMHY0VWlXc3pzOFdQZVI1Q3h0NjhmaE8wMnhsSWpZNHF1RXRjalpHOF9JRXYxRFQ3R1dRdEp2aGtxTlN2WkdfWVZkWWFlOXo0UU0xYjNidkszSjk1U28tcVlHbkxEaVNkNWxZT0ljTkVHbVMtaUFoMGg1RmdWOFEtekE?oc=5",
-     "t": "Autostrada A1 Sibiu – Pitești. MT a emis autorizația de construire pentru Secțiunea 2 Boița – Cornetu. CNAIR urmează să emită ordinul de începere a lucrărilor",
-     "s": "Economedia",
      "d": "2026-12-10"
     },
     {
@@ -146,7 +146,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-12-07",
     "f": 13.92,
@@ -198,9 +198,9 @@
      "d": "2026-12-03"
     },
     {
-     "v": "fpJtK_ibxlQ",
-     "t": "Autostrada A1 | Sibiu-Pitești | Lot 4 | Curtea de Argeș-Tigveni | Tunel Momaia",
-     "c": "Alin Alecu",
+     "v": "tIRzVthJ6NE",
+     "t": "A fost deschisă circulația pe cei 9,86 de kilometri ai secțiunii 4 Tigveni-Curtea de Argeș din A1",
+     "c": "HotNewsRomania",
      "h": "",
      "d": "2026-12-03"
     }
@@ -225,7 +225,7 @@
      "d": "2026-12-03"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-12-07",
     "f": 22.58,
@@ -304,7 +304,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 83,
     "q": "",
@@ -320,6 +320,13 @@
   },
   "a3-nm": {
    "videos": [
+    {
+     "v": "2aXCQ0ZBPnA",
+     "t": "Autostrada A3 Nãdãșelu - Mihãiești | Ep. 21 | Modificare traseu Nãdãșelu - 12.12.2026",
+     "c": "Raul Pristopan",
+     "h": "",
+     "d": "2026-12-13"
+    },
     {
      "v": "CeXc6JJPcXg",
      "t": "A3 - 11.12.2026 Viaductele ÖZALTIN de la Nădășelu și Topa Mică",
@@ -354,13 +361,6 @@
      "c": "Yasin Altunsoy",
      "h": "",
      "d": "2026-11-30"
-    },
-    {
-     "v": "6z3dowlyPH0",
-     "t": "Autostrada A3 - ARL asfaltează viaductul Nădășelu, iar Viarom se ocupă de asfaltarea terasamentului",
-     "c": "TOPO TERRA",
-     "h": "",
-     "d": "2026-11-29"
     }
    ],
    "news": [
@@ -383,7 +383,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-12-07",
     "f": 92.58,
@@ -462,7 +462,7 @@
      "d": "2026-12-01"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-22",
     "f": 59.18,
@@ -541,7 +541,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-12-07",
     "f": 92.58,
@@ -620,7 +620,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -695,7 +695,7 @@
      "d": "2026-12-05"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -770,7 +770,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 98,
     "q": "",
@@ -849,7 +849,7 @@
      "d": "2026-12-04"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 90,
     "q": "",
@@ -885,7 +885,7 @@
      "d": "2026-07-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l1": {
    "videos": [],
@@ -909,7 +909,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l2": {
    "videos": [],
@@ -933,7 +933,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l3": {
    "videos": [],
@@ -957,7 +957,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l4": {
    "videos": [],
@@ -975,7 +975,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l5": {
    "videos": [],
@@ -999,7 +999,7 @@
      "d": "2025-07-08"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a6-l6": {
    "videos": [],
@@ -1023,7 +1023,7 @@
      "d": "2026-11-01"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a7-bp1": {
    "videos": [
@@ -1090,7 +1090,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 84.4,
     "q": "",
@@ -1169,7 +1169,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1248,7 +1248,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 61.07,
     "q": "",
@@ -1284,7 +1284,7 @@
      "d": "2026-11-12"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1328,7 +1328,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1364,7 +1364,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1396,7 +1396,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1428,7 +1428,7 @@
      "d": "2026-11-04"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1503,7 +1503,7 @@
      "d": "2026-12-03"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1539,7 +1539,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1571,7 +1571,7 @@
      "d": "2026-10-29"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-22",
     "faza": "proiectare – 22% (raport supervizor 9 oct. 2026); certificat constatator pozitiv CNIR (25 mai–23 aug. 2026), întârziere 126 zile la un termen intermediar",
@@ -1591,6 +1591,13 @@
      "d": "2026-12-11"
     },
     {
+     "v": "uJd2-ZjaRDo",
+     "t": "Autostrada A8 Târgu Mureș-Tg Neamț. Montare grinzi lot 1D Joseni-Ditrău. 9.12.2026",
+     "c": "CNIR",
+     "h": "",
+     "d": "2026-12-09"
+    },
+    {
      "v": "UFB9sK8K5Zc",
      "t": "Autostrada A8 Targu Mures - Targu Neamt. Lotul 1D Joseni - Ditrau: 9/12/26",
      "c": "ARENA Constructiilor",
@@ -1601,13 +1608,6 @@
      "v": "KEyv_tfSndQ",
      "t": "Se montează grinzile pe lotul 1D Joseni-Ditrău al Autostrăzii A8",
      "c": "Litera 9",
-     "h": "",
-     "d": "2026-12-09"
-    },
-    {
-     "v": "uJd2-ZjaRDo",
-     "t": "Autostrada A8 Târgu Mureș-Tg Neamț. Montare grinzi lot 1D Joseni-Ditrău. 9.12.2026",
-     "c": "CNIR",
      "h": "",
      "d": "2026-12-09"
     },
@@ -1628,6 +1628,12 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlRVZU4tcGJYMzZEN0pPVWlhQ29rRWJ0UHgta1JGZ19uNDNlQU55TXllVVBKZTRDTWliRTNuTHZvNHo2UG5fYlM2NlhOcEE1OFhMNTllbUhEMlJsYlNkMmxyRUVnTlZISEdlNDdpQTNUMFNXY0huRExEQVVxX1lOVVF3UkhUSFpXZ2E3dWt2WTdBcTZmZ2VlbXd6Rld4TTVwWWhFZEVjczZXdE9hUnRfc2VDYnc2aGM?oc=5",
+     "t": "Autostrada A8: Lucrările pe lotul Joseni–Ditrău au ajuns la 20%. A început montarea primelor grinzi",
+     "s": "Punctul",
+     "d": "2026-12-13"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVA5cWtNU2tlTXNTZWgzNFIzdDB5UkxTRFYyWVBseU53NldscXdGdTFpQWRNcUY0SjVLTllrX0g3eFgwV05uTXJPTU4tdmtLamphN3dqazZWY0lzRFlMWks5VTVjZ1lpb0FCWDZ1YnU0RVVrYTFLbl9iWVZqMUNkWDYxcDVzNjFlNEpvc2RGMkRkV0FhY3dhSm4wTHcxTWNwN1hzQmcyQWhMTjQ0TlhWdDduTFJ6Z2tRc0dNVXlUUWx3QQ?oc=5",
      "t": "Ritm sustinut pe A8 Joseni – Ditrau: Danlin XXL atinge 20% progres fizic dupa patru luni de lucrari",
      "s": "Cine construieste?",
@@ -1638,22 +1644,16 @@
      "t": "Autostrada A8, Joseni-Ditrău: Lucrările ajung la 20%, se montează grinzi la ecoduct",
      "s": "Agenda Constructiilor",
      "d": "2026-12-11"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa3Mtck91ek1qZzhseHdfeUZBbnBsSHB1TnNkMk05SkJnanB1SnZqSm5LeFc2Rmc1UndGOGVlSmFLZFpidV93T1MwZ1I1OGVHUUZ5WWJtQnpCSW5pUmp5Nk1jRFRad3c1RlVPZjB1bUlSRE02c3hNWWtJQ0l6eGhJTl9uYjBqMGowcC1CT3BVZGFaUFlmdGhzWXVHcHNZNEptMGtMeFJKbXQ5VzBSSjVtUjkyUHZ1OWV0YXFWNFlEakJheFdnZU9qQUtYcXBXOHZyZ0Y1OGJxemN6VTJ5Q0Y2ZXl4RmJyRG00S2NCS2ZIa1BIakxtTHl0Z0pRUQ?oc=5",
-     "t": "Autostrada A8: Lotul Joseni – Ditrău a ajuns la 20% execuție",
-     "s": "Economedia",
-     "d": "2026-12-11"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 20,
     "q": "",
     "faza": "",
-    "d": "2026-12-12",
-    "s": "Cine construieste?",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVA5cWtNU2tlTXNTZWgzNFIzdDB5UkxTRFYyWVBseU53NldscXdGdTFpQWRNcUY0SjVLTllrX0g3eFgwV05uTXJPTU4tdmtLamphN3dqazZWY0lzRFlMWks5VTVjZ1lpb0FCWDZ1YnU0RVVrYTFLbl9iWVZqMUNkWDYxcDVzNjFlNEpvc2RGMkRkV0FhY3dhSm4wTHcxTWNwN1hzQmcyQWhMTjQ0TlhWdDduTFJ6Z2tRc0dNVXlUUWx3QQ?oc=5"
+    "d": "2026-12-13",
+    "s": "Punctul",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlRVZU4tcGJYMzZEN0pPVWlhQ29rRWJ0UHgta1JGZ19uNDNlQU55TXllVVBKZTRDTWliRTNuTHZvNHo2UG5fYlM2NlhOcEE1OFhMNTllbUhEMlJsYlNkMmxyRUVnTlZISEdlNDdpQTNUMFNXY0huRExEQVVxX1lOVVF3UkhUSFpXZ2E3dWt2WTdBcTZmZ2VlbXd6Rld4TTVwWWhFZEVjczZXdE9hUnRfc2VDYnc2aGM?oc=5"
    }
   },
   "a8-2a": {
@@ -1678,7 +1678,7 @@
      "d": "2026-11-01"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-19",
     "faza": "proiectare întârziată: perioada de proiectare (14 luni) expirată la 31 aug. 2026, PTE neaprobat, întârzieri de până la 278 zile; certificat constatator negativ CNIR (retras din SEAP, constatările rămân valabile)",
@@ -1710,7 +1710,7 @@
      "d": "2026-11-21"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1742,7 +1742,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1817,7 +1817,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 14,
     "q": "",
@@ -1868,7 +1868,7 @@
      "d": "2026-11-02"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-09",
     "faza": "proiectare (diagnostic arheologic; pregătire șantier pe primii 5,5 km, legătura A8–A7)",
@@ -1882,15 +1882,15 @@
    "videos": [],
    "news": [
     {
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdm1lbVFsbTVWZkUwSXZHYV90YVJGVm5HNXR5dHRvY2k0bElIUS1Ea2VjS3JjTUo1anJodTBwWWVZalpBNGc5MlJyajQwU2s1OWRKeXo0TVBGS2VLa05RakZtdHhIUkpTdzJ3LS1paHI0LV96cVBRNHNyaFJkdDlsT0p1Q19nMnoxYTF3U090WkVmZHlBZng5WWxhYmRsQ1NwMlJjQ18wMlh1bC05ZXhzZHI2cllDaTZWY3c0RHd5bk1UODFNbFh1SDJXeXRCUkdjc2cw?oc=5",
-     "t": "Curtea de Apel București a amânat cu o lună judecarea contestațiilor depuse pe lotul Târgu Frumos – Lețcani din A8",
-     "s": "News Pascani",
-     "d": "2026-12-10"
-    },
-    {
      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3pkcWRKR3VFbnNfSWg0TzVmVW1jX0JqZVE0Z0xPYTl0RFJZN1h2MzVZeURpRGRIRFRGZjBQVjVTRGR4djNqVXgwMTU5dTNoYjhScWtVOWJGcFMxaV9LQ3R2ajZfUmlTVFBSRHhVUngxcy1lNkJsaEpJendTREZ3QWFBY2xmS1BNYzZPNjRhVTlIVF9TOGhMbmpYVndjaWJDMVhYekZwS00zbHBMdXMwaFh5QTNIcFd6NnRxZ25JeFNwc1VWQ0tSYUZ0M1ZUakJQaFdGckFDel8?oc=5",
      "t": "Curtea de Apel București a amânat cu o lună judecarea contestațiilor depuse pe lotul Târgu Frumos – Lețcani din A8",
      "s": "7est.ro",
+     "d": "2026-12-10"
+    },
+    {
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdm1lbVFsbTVWZkUwSXZHYV90YVJGVm5HNXR5dHRvY2k0bElIUS1Ea2VjS3JjTUo1anJodTBwWWVZalpBNGc5MlJyajQwU2s1OWRKeXo0TVBGS2VLa05RakZtdHhIUkpTdzJ3LS1paHI0LV96cVBRNHNyaFJkdDlsT0p1Q19nMnoxYTF3U090WkVmZHlBZng5WWxhYmRsQ1NwMlJjQ18wMlh1bC05ZXhzZHI2cllDaTZWY3c0RHd5bk1UODFNbFh1SDJXeXRCUkdjc2cw?oc=5",
+     "t": "Curtea de Apel București a amânat cu o lună judecarea contestațiilor depuse pe lotul Târgu Frumos – Lețcani din A8",
+     "s": "News Pascani",
      "d": "2026-12-10"
     },
     {
@@ -1900,7 +1900,7 @@
      "d": "2026-12-09"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a8-l3": {
    "videos": [
@@ -1967,7 +1967,7 @@
      "d": "2026-12-03"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2035,7 +2035,7 @@
      "d": "2026-11-30"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2110,7 +2110,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 80,
     "q": "",
@@ -2146,7 +2146,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a9-jm": {
    "videos": [],
@@ -2164,7 +2164,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z"
+   "checkedAt": "2026-12-13T19:31:17.865Z"
   },
   "a13-l1": {
    "videos": [
@@ -2231,7 +2231,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 29.46,
     "q": "",
@@ -2310,7 +2310,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 56.1,
     "q": "",
@@ -2389,7 +2389,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 56.86,
     "q": "",
@@ -2468,7 +2468,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 48.54,
     "q": "",
@@ -2504,7 +2504,7 @@
      "d": "2026-10-27"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "d": "2026-10-02",
     "f": 0,
@@ -2540,7 +2540,7 @@
      "d": "2026-11-18"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2615,7 +2615,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": 99,
     "q": "",
@@ -2659,7 +2659,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2691,7 +2691,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2723,7 +2723,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2755,7 +2755,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2791,7 +2791,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2827,7 +2827,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-12T20:07:13.185Z",
+   "checkedAt": "2026-12-13T19:31:17.865Z",
    "progress": {
     "p": null,
     "q": "",
