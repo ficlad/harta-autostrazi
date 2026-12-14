@@ -175,6 +175,8 @@ function extractProgress(title) {
   const p = parseFloat(m[2].replace(',', '.'));
   if (!(p > 0 && p <= 100)) return null;
   const q = m[1] === 'peste' || m[1] === 'aproape' || m[1] === 'sub' ? m[1] : (m[1] ? 'aproape' : '');
+  // „proiectarea a ajuns la 60%” e stadiul proiectării, nu execuția fizică
+  if (/proiect/.test(t)) return { p: null, q: '', faza: `proiectare – ${q ? q + ' ' : ''}${String(p).replace('.', ',')}%` };
   return { p, q };
 }
 
@@ -231,7 +233,7 @@ for (const s of SEGMENTS) {
   const clean = ({ road, ...x }) => x;
   const vids = s.status === 'c'
     ? uniq([...(vAssigned[s.id] || []).map(clean), ...(old.videos || [])], 'v').sort(byDate).slice(0, MAX_VIDEOS) : [];
-  const news = uniq([...(nAssigned[s.id] || []).map(clean), ...(old.news || [])], 'u').sort(byDate).slice(0, MAX_ITEMS);
+  const news = uniq(uniq([...(nAssigned[s.id] || []).map(clean), ...(old.news || [])], 'u').map(n => ({ ...n, _k: norm(n.t).slice(0, 60) })), '_k').map(({ _k, ...n }) => n).sort(byDate).slice(0, MAX_ITEMS);
   newV += vids.filter(v => !(old.videos || []).some(o => o.v === v.v)).length;
   newN += news.filter(n => !(old.news || []).some(o => o.u === n.u)).length;
   // grad de execuție: păstrează valoarea existentă; o înlocuiește doar cu una din presă, cu dată mai nouă
@@ -242,7 +244,7 @@ for (const s of SEGMENTS) {
       if (!g || !n.d) continue;
       if (!progress || !progress.d || n.d > progress.d) {
         const keepFin = progress && progress.f != null ? { f: progress.f, fd: progress.fd, fs: progress.fs, fu: progress.fu } : {};
-        progress = { p: g.p, q: g.q, faza: '', d: n.d, s: n.s || '', u: n.u, ...keepFin };
+        progress = { p: g.p, q: g.q, faza: g.faza || '', d: n.d, s: n.s || '', u: n.u, ...keepFin };
         newP++;
       }
       break; // doar cea mai nouă știre cu procent
