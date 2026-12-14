@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-14T21:38:56.381Z",
- "summary": "12 filmări noi, 48 știri noi, 5 grade de execuție actualizate",
+ "lastRun": "2026-12-14T22:49:57.205Z",
+ "summary": "12 filmări noi, 0 știri noi, 4 grade de execuție actualizate",
  "lots": {
   "a0-l1": {
    "videos": [
@@ -17,6 +17,13 @@
      "c": "Euro24Info",
      "h": "",
      "d": "2026-12-14"
+    },
+    {
+     "v": "GV5KiXisbds",
+     "t": "A0 Nord Lot1 între km 10 și km 20 | 13.12.2026",
+     "c": "GeorgeDinAer",
+     "h": "",
+     "d": "2026-12-13"
     },
     {
      "v": "825BVDn9o5U",
@@ -36,13 +43,6 @@
      "v": "W5XPFaY-dFA",
      "t": "[05 DEC 2026] AUTOSTRADA A0 NORD LOT 1 COMPLET!! JOITA-CORBEANCA! 4K! PIZZAROTTI-RETTER.",
      "c": "Infrastructura Romania",
-     "h": "",
-     "d": "2026-12-05"
-    },
-    {
-     "v": "wxl8V5fIB0I",
-     "t": "A0 Nord Lot 1 - Complet | 4.12.2026",
-     "c": "GeorgeDinAer",
      "h": "",
      "d": "2026-12-05"
     }
@@ -67,7 +67,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 90,
     "q": "",
@@ -146,7 +146,7 @@
      "d": "2026-12-11"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 18.39,
     "q": "",
@@ -225,7 +225,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-12-07",
     "f": 22.58,
@@ -277,11 +277,11 @@
      "d": "2026-12-05"
     },
     {
-     "v": "g4emmG3RINo",
-     "t": "PROGRES SPECTACULOS PE ȘANTIERUL AUTOSTRĂZII A1 MARGINA – HOLDEA",
-     "c": "Hunedoara1",
+     "v": "ZSWy9-jJQQc",
+     "t": "ȘANTIER. Autostrada Lugoj - Deva, zona tunelurilor 360 - 8k",
+     "c": "Virtual Press",
      "h": "",
-     "d": "2026-12-03"
+     "d": "2026-12-05"
     }
    ],
    "news": [
@@ -304,7 +304,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 83,
     "q": "",
@@ -320,6 +320,13 @@
   },
   "a3-nm": {
    "videos": [
+    {
+     "v": "gGlwIwD5csI",
+     "t": "Autostrada A3 Nădășelu-Zimbor văzută de la volan, 12. 12. 2026",
+     "c": "Cristian Marius Man",
+     "h": "",
+     "d": "2026-12-14"
+    },
     {
      "v": "2aXCQ0ZBPnA",
      "t": "Autostrada A3 Nãdãșelu - Mihãiești | Ep. 21 | Modificare traseu Nãdãșelu - 12.12.2026",
@@ -354,13 +361,6 @@
      "c": "Raul Pristopan",
      "h": "",
      "d": "2026-12-06"
-    },
-    {
-     "v": "HqBdTBv1crU",
-     "t": "🚧 A3 Autostrada Transilvania | Actualizare Completă de la Nădășelu 30.11.2026",
-     "c": "Yasin Altunsoy",
-     "h": "",
-     "d": "2026-11-30"
     }
    ],
    "news": [
@@ -383,7 +383,7 @@
      "d": "2026-12-11"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-12-07",
     "f": 92.58,
@@ -462,7 +462,7 @@
      "d": "2026-12-03"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-22",
     "f": 59.18,
@@ -478,6 +478,20 @@
   },
   "a3-mz": {
    "videos": [
+    {
+     "v": "MmuJ-pVKv8E",
+     "t": "Autostrada A3 Zimbor-Nădășelu - 12.12.2026",
+     "c": "Asociația Pro Infrastructură",
+     "h": "",
+     "d": "2026-12-14"
+    },
+    {
+     "v": "88MgV-ZJ03c",
+     "t": "Autostrada A3, loading... 99%, filmare integrală Nădășelu-Zimbor, 12. 12. 2026",
+     "c": "Cristian Marius Man",
+     "h": "",
+     "d": "2026-12-13"
+    },
     {
      "v": "5-_A9kAooco",
      "t": "Autostrada A3, lot integral Zimbor-Nădășelu, 5 decembrie 2026",
@@ -505,20 +519,6 @@
      "c": "Cristian Marius Man",
      "h": "",
      "d": "2026-11-15"
-    },
-    {
-     "v": "wDkaM5awr6Y",
-     "t": "Autostrada A3, puncte cheie între Nădășelu și Zimbor, 7 noiembrie 2026",
-     "c": "Cristian Marius Man",
-     "h": "",
-     "d": "2026-11-08"
-    },
-    {
-     "v": "T9Jf1wPWccI",
-     "t": "Autostrada A3 Nădășelu-Zimbor - 29.10.2026",
-     "c": "Asociația Pro Infrastructură",
-     "h": "",
-     "d": "2026-11-01"
     }
    ],
    "news": [
@@ -541,7 +541,7 @@
      "d": "2026-12-11"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-12-07",
     "f": 92.58,
@@ -620,7 +620,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -695,7 +695,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -707,6 +707,20 @@
   },
   "a3-sc": {
    "videos": [
+    {
+     "v": "mQ9wkgwXX5A",
+     "t": "Autostrada Transilvania Chiribis - Suplacu de Barcau",
+     "c": "csokmaiprod",
+     "h": "",
+     "d": "2026-12-13"
+    },
+    {
+     "v": "hJwrHSRBm2A",
+     "t": "Autostrada Transilvania Nadaselu- Zimbor si Suplacu de Barcau- Chiribis vor fi date in trafic curand",
+     "c": "Infrastructura Romania",
+     "h": "",
+     "d": "2026-12-13"
+    },
     {
      "v": "_2Y3aB6aKfs",
      "t": "A3  Lot 3C2 Suplacu de Barcău -Chiribiș la ultimul contract | primele vs ultimele lucrări",
@@ -734,20 +748,6 @@
      "c": "actual de cluj",
      "h": "",
      "d": "2026-11-21"
-    },
-    {
-     "v": "pKmGrN9SxC8",
-     "t": "A3 Suplacu de Barcău–Chiribiș: Progres de 98%! Deschiderea, estimată în 2026",
-     "c": "Zetu Harrys",
-     "h": "",
-     "d": "2026-11-21"
-    },
-    {
-     "v": "-snmh-CgnFs",
-     "t": "Autostrada A3 Suplacu de Barcău – Chiribiș: tronsonul de 26 km e gata în proporție de 98%",
-     "c": "Media24 - știrile zilei",
-     "h": "",
-     "d": "2026-11-21"
     }
    ],
    "news": [
@@ -770,7 +770,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 98,
     "q": "",
@@ -849,7 +849,7 @@
      "d": "2026-12-04"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 98,
     "q": "peste",
@@ -885,7 +885,7 @@
      "d": "2026-07-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l1": {
    "videos": [],
@@ -909,7 +909,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l2": {
    "videos": [],
@@ -933,7 +933,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l3": {
    "videos": [],
@@ -957,7 +957,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l4": {
    "videos": [],
@@ -975,7 +975,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l5": {
    "videos": [],
@@ -999,7 +999,7 @@
      "d": "2025-07-08"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a6-l6": {
    "videos": [],
@@ -1023,16 +1023,37 @@
      "d": "2026-12-04"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a7-bp1": {
    "videos": [
+    {
+     "v": "S_dbM5xidJw",
+     "t": "AUTOSTRADA A7 Bacău - Pașcani | Noduri rutiere Filipești și Roman Sud 12.12.2026",
+     "c": "Raducu P Drum",
+     "h": "",
+     "d": "2026-12-12"
+    },
+    {
+     "v": "cDSsR2mMz9U",
+     "t": "Autostrada A7 - Bacău - Pașcani, Lot 1, Filmare Integrală, UMB [07.12.2026 / Ep. 21 - 82.40%]",
+     "c": "Ștef",
+     "h": "",
+     "d": "2026-12-08"
+    },
     {
      "v": "T5EA83XDOWg",
      "t": "AUTOSTRADA A7 Bacău - Pașcani LOT 1 | Săucești Trifești 08.12.2026",
      "c": "Raducu P Drum",
      "h": "",
      "d": "2026-12-08"
+    },
+    {
+     "v": "6HTn0xOoOwE",
+     "t": "A7/Nod Rutier Roman Sud. Bacau-Roman.Montarea parapetilor inainte de asfaltarea pasajelor.UMB",
+     "c": "Ovidiu Imbrea",
+     "h": "",
+     "d": "2026-12-07"
     },
     {
      "v": "GgqJX23oEH0",
@@ -1047,27 +1068,6 @@
      "c": "Infrastructura Romania",
      "h": "",
      "d": "2026-11-17"
-    },
-    {
-     "v": "tZlD5g4uhqo",
-     "t": "A7 Bacău – Pașcani | Lotul 1, Săucești – Trifești |  Nod rutier Filipești - Onișcani",
-     "c": "GeorgeDinAer",
-     "h": "",
-     "d": "2026-11-17"
-    },
-    {
-     "v": "DTUJcC4MzU4",
-     "t": "AUTOSTRADA A7 Bacău - Roman Nord 42 km | 14.11.2026 Maraton nr. 17",
-     "c": "Raducu P Drum",
-     "h": "",
-     "d": "2026-11-15"
-    },
-    {
-     "v": "s7W0o57vwKw",
-     "t": "AUTOSTRADA A7 Bacău - Pașcani LOT 1 | Nod rutier Filipești 12.11.2026",
-     "c": "Raducu P Drum",
-     "h": "",
-     "d": "2026-11-12"
     }
    ],
    "news": [
@@ -1090,7 +1090,7 @@
      "d": "2026-12-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 84.4,
     "q": "",
@@ -1169,7 +1169,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1248,7 +1248,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 61.07,
     "q": "",
@@ -1284,7 +1284,7 @@
      "d": "2026-11-12"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1328,7 +1328,7 @@
      "d": "2026-12-03"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1364,7 +1364,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1396,7 +1396,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1428,7 +1428,7 @@
      "d": "2026-11-04"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1503,7 +1503,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1539,7 +1539,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1559,19 +1559,19 @@
      "d": "2026-12-14"
     },
     {
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWZqVGtTaWJ3dkNpVzZsU2t0VGxWZ1JLaGhFRjRLQTkwVkhnYnJjREtaWWFHUjdEZDR5aE1lS3BlX29fZk9SamhOX2FzQ3pjc2hKVkdna1JVTFJiYWhweVVvaGJhdTlBT1VBbXlUeDYtUjZJWUxYMmNvQ09jUHM4SHZ0d1kzenZqb21JVjFaMTdFbzZkWWYwenNsZmE0ckFtc2tOUWhZZ0pJVkpld18wdG1QR0hLRnVXcHA0MEJ4UnBIYlU?oc=5",
-     "t": "Ce arată forajele de 7.000 de metri de pe lotul Sărățeni-Joseni al Autostrăzii A8 și în ce stadiu a ajuns proiectarea",
-     "s": "Libertatea",
-     "d": "2026-12-14"
-    },
-    {
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjZGUmNwUGZHdXJzc25wMEJHMEF1X2Y5SFF5YTVUM3dXNlhRU2RyUG5Wbm5PT2wtRWp3eWtWNTRSeVBlRGd2aG9Jc1NjbGVCNzZIN0VuYTRkbXNOTzh3UGU2MUxfNlNJN2ZIdWpxQzlkbmNmanVGanNtNGY3emdsODVzaHBDaDVPSGxDNng0a0Q4QTdsOC1uMTVwVVhFVG8wWGZtcFRubHZDeEloZTBmaG5hSFBfd0xMV0E?oc=5",
      "t": "Autostrada Unirii A8: Proiectarea a ajuns la 60% pe lotul Sărățeni – Joseni, câștigat de Umbrărescu",
      "s": "Euro Oltenia Info",
      "d": "2026-12-14"
+    },
+    {
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWZqVGtTaWJ3dkNpVzZsU2t0VGxWZ1JLaGhFRjRLQTkwVkhnYnJjREtaWWFHUjdEZDR5aE1lS3BlX29fZk9SamhOX2FzQ3pjc2hKVkdna1JVTFJiYWhweVVvaGJhdTlBT1VBbXlUeDYtUjZJWUxYMmNvQ09jUHM4SHZ0d1kzenZqb21JVjFaMTdFbzZkWWYwenNsZmE0ckFtc2tOUWhZZ0pJVkpld18wdG1QR0hLRnVXcHA0MEJ4UnBIYlU?oc=5",
+     "t": "Ce arată forajele de 7.000 de metri de pe lotul Sărățeni-Joseni al Autostrăzii A8 și în ce stadiu a ajuns proiectarea",
+     "s": "Libertatea",
+     "d": "2026-12-14"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 60,
     "q": "",
@@ -1646,7 +1646,7 @@
      "d": "2026-12-11"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 20,
     "q": "",
@@ -1678,7 +1678,7 @@
      "d": "2026-11-21"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-19",
     "faza": "proiectare întârziată: perioada de proiectare (14 luni) expirată la 31 aug. 2026, PTE neaprobat, întârzieri de până la 278 zile; certificat constatator negativ CNIR (retras din SEAP, constatările rămân valabile)",
@@ -1710,7 +1710,7 @@
      "d": "2026-11-21"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1742,7 +1742,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1817,7 +1817,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 14,
     "q": "",
@@ -1868,7 +1868,7 @@
      "d": "2026-11-02"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-09",
     "faza": "proiectare (diagnostic arheologic; pregătire șantier pe primii 5,5 km, legătura A8–A7)",
@@ -1900,7 +1900,7 @@
      "d": "2026-12-09"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1975,7 +1975,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2043,7 +2043,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2118,7 +2118,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 80,
     "q": "",
@@ -2154,7 +2154,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a9-jm": {
    "videos": [],
@@ -2178,10 +2178,24 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z"
+   "checkedAt": "2026-12-14T22:49:57.205Z"
   },
   "a13-l1": {
    "videos": [
+    {
+     "v": "wjEda4yQ4LA",
+     "t": "Autostrada A13 Sibiu Făgăraș lot1  Boița Avrig lucrări Nod Boița 09 12 2026",
+     "c": "IOAN ADRIAN GICA",
+     "h": "",
+     "d": "2026-12-10"
+    },
+    {
+     "v": "Yr3HjYbf5p4",
+     "t": "Makyol Construction Sibiu-Făgăraș Highway Project Lot-1 Progress Video 04.12.2026",
+     "c": "MAKYOL Sibiu-Fagaraş Highway Project Lot-1",
+     "h": "",
+     "d": "2026-12-05"
+    },
     {
      "v": "ic85Vyit4fU",
      "t": "Autostrada #A13 Sibiu - Făgăraș avansează pe toate cele patru loturi de 68 de kilometri",
@@ -2209,20 +2223,6 @@
      "c": "IOAN ADRIAN GICA",
      "h": "",
      "d": "2026-11-18"
-    },
-    {
-     "v": "gTvsN0QNptA",
-     "t": "Autostrada A13 Sibiu Făgăraș lot1 Boița Avrig lucrari Nod Boița 09 11 2026",
-     "c": "IOAN ADRIAN GICA",
-     "h": "",
-     "d": "2026-11-11"
-    },
-    {
-     "v": "5DTZHPAW3aI",
-     "t": "A13 Lot 1 Sibiu - Făgăraș: Lucrări nod Boița",
-     "c": "AutoInfraHUB",
-     "h": "",
-     "d": "2026-11-05"
     }
    ],
    "news": [
@@ -2245,7 +2245,7 @@
      "d": "2026-11-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 29.46,
     "q": "",
@@ -2324,7 +2324,7 @@
      "d": "2026-11-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 56.1,
     "q": "",
@@ -2403,7 +2403,7 @@
      "d": "2026-11-28"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 56.86,
     "q": "",
@@ -2482,7 +2482,7 @@
      "d": "2026-12-08"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 48.54,
     "q": "",
@@ -2518,7 +2518,7 @@
      "d": "2026-10-27"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "d": "2026-10-02",
     "f": 0,
@@ -2554,7 +2554,7 @@
      "d": "2026-11-18"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2629,7 +2629,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": 99,
     "q": "",
@@ -2673,7 +2673,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2705,7 +2705,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2737,7 +2737,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2769,7 +2769,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2805,7 +2805,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2841,7 +2841,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-14T21:38:56.381Z",
+   "checkedAt": "2026-12-14T22:49:57.205Z",
    "progress": {
     "p": null,
     "q": "",
