@@ -1,9 +1,13 @@
 CESTRIN: 141 obiecte
-OSM: 9896 segmente de la https://overpass-api.de/api/interpreter
+Overpass eșuat: https://overpass-api.de/api/interpreter 502
+Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
+Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
+Eroare OSM: Unexpected token '<', "<?xml vers"... is not valid JSON
 Overpass eșuat: https://overpass-api.de/api/interpreter 502
 Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
 Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
 Overpass eșuat: https://overpass-api.de/api/interpreter 502
 Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
 Overpass eșuat: Unexpected token '<', "<?xml vers"... is not valid JSON
-Eroare noduri (rămâne fișierul vechi): Unexpected token '<', "<?xml vers"... is not valid JSON
+Geometria drumurilor legate nu s-a putut descărca: Unexpected token '<', "<?xml vers"... is not valid JSON
+Noduri: 5690 bretele, 385 ieșiri, 5559 drumuri legate
