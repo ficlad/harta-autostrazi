@@ -13,7 +13,7 @@ concurrency:
 jobs:
   context:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -21,10 +21,15 @@ jobs:
           node-version: 22
       - name: Descarcă drumurile și localitățile din jurul șantierelor
         run: |
+          git config user.name "harta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3 4; do
             node scripts/fetch-context.mjs | tee ctx.log
+            # salvează ce s-a descărcat, ca o rulare întreruptă să poată fi reluată
+            git add data/raw/context.json
+            git diff --cached --quiet || { git commit -qm "Drumuri și localități: descărcare parțială"; git pull -q --rebase; git push -q; }
             grep -q "complet" ctx.log && break
-            sleep 90
+            sleep 120
           done
           rm -f ctx.log
       - name: Construiește stratul pentru hartă
@@ -32,8 +37,6 @@ jobs:
           node scripts/build-context.mjs
       - name: Salvează
         run: |
-          git config user.name "harta-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/raw/context.json src/ctx.json
           git diff --cached --quiet || git commit -m "Actualizare drumuri și localități (OpenStreetMap)"
           git pull --rebase

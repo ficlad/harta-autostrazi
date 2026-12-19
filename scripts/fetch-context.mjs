@@ -28,10 +28,10 @@ const EPS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/os
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function overpass(q) {
   let last;
-  for (let i = 0; i < 8; i++) {
+  for (let i = 0; i < 5; i++) {
     const ep = EPS[i % EPS.length];
     try {
-      const r = await fetch(ep, { method: 'POST', body: 'data=' + encodeURIComponent(q), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'harta-autostrazi (github.com/ficlad/harta-autostrazi)' } });
+      const r = await fetch(ep, { signal: AbortSignal.timeout(200000), method: 'POST', body: 'data=' + encodeURIComponent(q), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'harta-autostrazi (github.com/ficlad/harta-autostrazi)' } });
       const txt = await r.text();
       if (!r.ok || txt[0] !== '{') throw new Error(ep + ' ' + r.status + ' ' + txt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 160));
       return JSON.parse(txt);
