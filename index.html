@@ -72,6 +72,27 @@ header h1{margin:0;font:800 20px/1.2 var(--font-d);letter-spacing:.01em;display:
 .det{pointer-events:none}
 .rdn{fill:none;stroke:var(--faint);stroke-opacity:.7;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .rdn.c,.rdn.p{stroke-dasharray:3 3}
+/* context lângă șantiere: drumuri DN / DJ / DC și localități (OSM), doar la zoom */
+:root{--r-n:#e0959a;--r-n-t:#b3313b;--r-j:#e2c97e;--r-j-t:#866410;--r-l:#cfd4d1}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--r-n:#7d4146;--r-n-t:#f0959c;--r-j:#6e6136;--r-j-t:#e3c56f;--r-l:#323b40}}
+:root[data-theme="dark"]{--r-n:#7d4146;--r-n-t:#f0959c;--r-j:#6e6136;--r-j-t:#e3c56f;--r-l:#323b40}
+.ctx{pointer-events:none}
+.ctx-r{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.ctx-r.n{stroke:var(--r-n);stroke-width:1.9}
+.ctx-r.j{stroke:var(--r-j);stroke-width:1.4;display:none}
+.ctx-r.l{stroke:var(--r-l);stroke-width:1;display:none}
+.ctxr.zj .ctx-r.j,.ctxr.zl .ctx-r.l{display:inline}
+.ctx-l text{font-family:var(--font-b);paint-order:stroke;stroke:var(--land);stroke-width:3px;stroke-linejoin:round}
+.ctx-l .pl{fill:var(--muted)}
+.ctx-l .pl.t{fill:var(--fg);font-weight:600}
+.ctx-l circle{fill:var(--muted);stroke:var(--land);stroke-width:1}
+.ctx-l .rf{font-family:var(--font-m);font-weight:600}
+.ctx-l .rf.n{fill:var(--r-n-t)} .ctx-l .rf.j{fill:var(--r-j-t)} .ctx-l .rf.l{fill:var(--faint)}
+.mapwrap.noctx .ctx{display:none}
+.mapwrap.bm-sat .ctx-l text{stroke:rgba(0,0,0,.7)}
+.mapwrap.bm-sat .ctx-l .pl{fill:#fff}
+.lg-ctx label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.lg-ctx input{margin:0;accent-color:var(--sign)}
 .ramp{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .ramp.o{stroke:var(--c-open)} .ramp.c{stroke:var(--c-work)} .ramp.p{stroke:var(--c-tender)}
 .mapwrap.bm-sat .rdn{stroke:rgba(255,255,255,.55)}
@@ -236,6 +257,7 @@ footer{padding:16px 16px 24px;font-size:12.5px;color:var(--muted);border-top:8px
     <div><svg width="30" height="10"><line x1="3" y1="5" x2="27" y2="5" stroke="var(--c-open)" stroke-width="2.5" stroke-linecap="round"/></svg>Deschis circulației</div>
     <div><svg width="30" height="10" viewBox="-15 -5 30 10"><line x1="-12" y1="0" x2="12" y2="0" stroke="var(--c-work)" stroke-width="4.5" stroke-linecap="round"/><circle r="3" class="node"/></svg>Capăt de lot</div>
     <div class="lg-j"><svg width="30" height="10" viewBox="-15 -5 30 10"><circle r="3.6" fill="var(--sign)" stroke="var(--panel)" stroke-width="1.5"/></svg>Nod rutier (la zoom)</div>
+    <div class="lg-ctx"><svg width="30" height="10"><line x1="3" y1="3" x2="27" y2="3" stroke="var(--r-n)" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="8" x2="27" y2="8" stroke="var(--r-j)" stroke-width="1.5" stroke-linecap="round"/></svg><label><input type="checkbox" id="ctxon" checked>DN, DJ și localități (la zoom)</label></div>
     <div><svg width="30" height="16" viewBox="-15 -8 30 16"><g class="vm"><circle r="7"/><path d="M-2.2,-3.2 L3.4,0 L-2.2,3.2Z"/></g></svg>Are filmare recentă</div>
   </div>
   <div class="tip card" id="tip" hidden></div>
@@ -372,6 +394,7 @@ const VIDEOS = {"a0-l1":[{"v":"mcO2XWW0JCM","t":"E gata de deschidere și Lotul 
 const LIVE_JSON = "live.json";
 const GEO_URL = "src/geo-lots.json";
 const DETAIL_URL = "src/geo-detail.json";
+const CTX_URL = "src/ctx.json";
 const TILES = true;
 </script>
 <script>
@@ -414,7 +437,7 @@ const lotEnds = s => s.ends || [s.pts[0], s.pts[s.pts.length-1]];
 const openData = () => detOn ? DET.open.map(c => ({c})) : OPENG ? OPENG.map(c => ({c})) : OPEN.map(o => ({c: o[1].map(p => [p[1], p[0]])}));
 const openPath = d => pd(d.c);
 
-const gLand = g.append('g'), gRoad = g.append('g').attr('class','det'), gRamp = g.append('g').attr('class','det'), gCase = g.append('g'), gOpen = g.append('g'), gSeg = g.append('g'), gHalo = g.append('g'), gNode = g.append('g'), gJunc = g.append('g').attr('class','juncs'), gVid = g.append('g'), gCity = g.append('g'), gEnds = g.append('g'), gHit = g.append('g');
+const gLand = g.append('g'), gCtxR = g.append('g').attr('class','ctx ctxr'), gRoad = g.append('g').attr('class','det'), gRamp = g.append('g').attr('class','det'), gCase = g.append('g'), gOpen = g.append('g'), gSeg = g.append('g'), gHalo = g.append('g'), gNode = g.append('g'), gJunc = g.append('g').attr('class','juncs'), gVid = g.append('g'), gCtxL = g.append('g').attr('class','ctx ctx-l'), gCity = g.append('g'), gEnds = g.append('g'), gHit = g.append('g');
 let W, H, k = 1;
 let JUNC = [];
 const JZ = 4, JZT = 6;
@@ -450,7 +473,7 @@ function layout(){
     .attr('class', d => 'jn' + (d[3] === 'o' ? '' : ' plan'))
     .attr('data-x', d => proj([d[0], d[1]])[0]).attr('data-y', d => proj([d[0], d[1]])[1])
     .select('text').text(d => d[2]);
-  applyFilter(); drawHalo(); rescale();
+  drawCtx(); applyFilter(); drawHalo(); rescale();
 }
 // Localitățile de capăt ale unui lot, din numele lui („…: Leghin – Târgu Neamț/Moțca”)
 function ends(sg){
@@ -476,7 +499,85 @@ function rescale(){
   gJunc.style('display', k < JZ ? 'none' : null).classed('lbl', k >= JZT);
   if (k >= JZ) gJunc.selectAll('g.jn').attr('transform', function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / k})`; });
   if (k >= JZT) placeJuncLabels();
+  gCtxR.classed('zj', k >= CZJ).classed('zl', k >= CZL);
+  gCtxL.selectAll('g').attr('transform', d => `translate(${d.x},${d.y}) scale(${1 / k})`);
+  loadCtx(); queueCtx();
 }
+// ---- context lângă șantierele în execuție: drumuri DN / DJ / DC și localități (© OpenStreetMap), încărcat la primul zoom
+let CTX = null, ctxLoading = false, ctxOn = true, ctxRaf = 0;
+const CZ = 2, CZJ = 3.5, CZL = 6;
+const CTXMIN = { p1: 2, p2: 2, n: 3, j: 5, p3: 5, l: 9 };
+try { ctxOn = localStorage.getItem('harta-ctx') !== '0'; } catch(e){}
+function loadCtx(){
+  if (CTX || ctxLoading || !ctxOn || k < CZ || typeof CTX_URL === 'undefined') return;
+  ctxLoading = true;
+  fetch(CTX_URL).then(r => r.ok ? r.json() : null).then(j => { if (j && j.r){ CTX = prepCtx(j); drawCtx(); rescale(); } else ctxLoading = false; }).catch(() => { ctxLoading = false; });
+}
+function prepCtx(j){
+  const roads = j.r.map(([c, ref, g]) => ({ c, ref, g })), labels = [];
+  const km = (a, b) => Math.hypot((a[0] - b[0]) * 76.8, (a[1] - b[1]) * 111.3);
+  j.p.forEach(p => labels.push({ kind: 'p', z: 'p' + p[3], rank: p[3], t: p[0], p: [p[1], p[2]] }));
+  for (const r of roads){
+    if (!r.ref) continue;
+    let L = 0; for (let i = 1; i < r.g.length; i++) L += km(r.g[i - 1], r.g[i]);
+    if (L < 1.2) continue;
+    const at = L < 16 ? [L / 2] : Array.from({ length: Math.floor((L - 4) / 12) + 1 }, (_, i) => 6 + i * 12);
+    let acc = 0, ai = 0;
+    for (let i = 1; i < r.g.length && ai < at.length; i++){
+      const d = km(r.g[i - 1], r.g[i]);
+      while (ai < at.length && acc + d >= at[ai]){ const f = d ? (at[ai] - acc) / d : 0; labels.push({ kind: 'r', z: r.c, c: r.c, t: r.ref, p: [r.g[i - 1][0] + (r.g[i][0] - r.g[i - 1][0]) * f, r.g[i - 1][1] + (r.g[i][1] - r.g[i - 1][1]) * f] }); ai++; }
+      acc += d;
+    }
+  }
+  const ord = { p1: 0, p2: 1, n: 2, j: 3, p3: 4, l: 5 };
+  labels.sort((a, b) => ord[a.z] - ord[b.z]);
+  labels.forEach((o, i) => o.id = i);
+  return { roads, labels };
+}
+function drawCtx(){
+  if (!CTX) return;
+  gCtxR.selectAll('path').data(CTX.roads).join('path').attr('class', d => 'ctx-r ' + d.c).attr('d', d => pd(d.g));
+  CTX.labels.forEach(o => { const q = proj(o.p); o.x = q[0]; o.y = q[1]; });
+  gCtxL.selectAll('g').remove();
+  queueCtx();
+}
+const queueCtx = () => { if (!ctxRaf) ctxRaf = requestAnimationFrame(() => { ctxRaf = 0; placeCtxLabels(); }); };
+// etichetele nu se suprapun: întâi orașele, apoi DN, DJ, satele, drumurile comunale; orașele principale au întâietate
+function placeCtxLabels(){
+  if (!CTX || !ctxOn || k < CZ){ gCtxL.selectAll('g').remove(); return; }
+  const t = d3.zoomTransform(svg.node()), boxes = [], chosen = [];
+  const hit = b => boxes.some(q => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]);
+  for (const c of CITIES){ const q = proj([c[2], c[1]]), x = t.applyX(q[0]), y = t.applyY(q[1]); boxes.push([x - 4, y - 18, x + 8 + c[0].length * 7.5, y + 4]); }
+  for (const o of CTX.labels){
+    if (k < CTXMIN[o.z]) continue;
+    const x = t.applyX(o.x), y = t.applyY(o.y);
+    if (x < -60 || x > W + 60 || y < -20 || y > H + 20) continue;
+    let b;
+    if (o.kind === 'p'){ const fs = o.rank < 3 ? 12 : 10.5; b = [x - 3, y - fs - 4, x + 7 + o.t.length * fs * 0.56, y + 3]; }
+    else { const w = o.t.length * 6.6; b = [x - w / 2 - 3, y - 8, x + w / 2 + 3, y + 8]; }
+    if (hit(b)) continue;
+    boxes.push(b); chosen.push(o);
+    if (chosen.length > 260) break;
+  }
+  gCtxL.selectAll('g').data(chosen, d => d.id).join(enter => {
+    const e = enter.append('g');
+    e.each(function(d){
+      const s = d3.select(this);
+      if (d.kind === 'p'){ s.append('circle').attr('r', d.rank < 3 ? 2.4 : 1.8); s.append('text').attr('class', 'pl' + (d.rank < 3 ? ' t' : '')).attr('x', 5).attr('y', -4).attr('font-size', d.rank < 3 ? 12 : 10.5).text(d.t); }
+      else s.append('text').attr('class', 'rf ' + d.c).attr('text-anchor', 'middle').attr('dy', '0.35em').attr('font-size', d.c === 'l' ? 9.5 : 10.5).text(d.t);
+    });
+    return e;
+  }).attr('transform', d => `translate(${d.x},${d.y}) scale(${1 / k})`);
+}
+function setCtx(on){
+  ctxOn = on;
+  document.querySelector('.mapwrap').classList.toggle('noctx', !on);
+  const cb = document.getElementById('ctxon'); if (cb) cb.checked = on;
+  try { localStorage.setItem('harta-ctx', on ? '1' : '0'); } catch(e){}
+  loadCtx(); queueCtx();
+}
+document.getElementById('ctxon').addEventListener('change', e => setCtx(e.target.checked));
+setCtx(ctxOn);
 // etichetele nodurilor nu se suprapun: se afișează pe rând (întâi cele deschise), sărind peste cele care s-ar călca
 function placeJuncLabels(){
   const t = d3.zoomTransform(svg.node()), boxes = [];
