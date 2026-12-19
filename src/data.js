@@ -14,7 +14,6 @@ const SEGMENTS = [
 {id:'a3-mz',road:'A3',name:'A3 Mihăiești – Zimbor',status:'c',km:13.3,term:'decembrie 2026 (anunțat pentru 20 dec.)',note:'Deschiderea Nădășelu – Zimbor e anunțată pentru 20 decembrie (neconfirmat oficial); CNAIR spune că lucrările UMB sunt terminate.',src:P130('a3.html'),pts:[[46.95,23.285],[46.98,23.28],[47.00,23.27]]},
 {id:'a3-pz',road:'A3',name:'A3 Poarta Sălajului – Zalău',status:'c',km:15.1,term:'2031',note:'Include tunelul Meseș (2,9 km).',src:P130('a3.html'),pts:[[47.07,23.20],[47.12,23.13],[47.17,23.06]]},
 {id:'a3-zn',road:'A3',name:'A3 Zalău – Nușfalău',status:'c',km:25.8,term:'2031',src:P130('a3.html'),pts:[[47.17,23.06],[47.19,22.90],[47.20,22.70]]},
-{id:'a3-sc',road:'A3',name:'A3 Suplacu de Barcău – Chiribiș',status:'c',km:26.4,term:'decembrie 2026',note:'Recepția e programată pe 16 decembrie (Prefectura Bihor, CNAIR); circulația se deschide după admiterea recepției.',src:P130('a3.html'),pts:[[47.25,22.52],[47.24,22.40],[47.22,22.22]]},
 {id:'a3-cb',road:'A3',name:'A3 Chiribiș – Biharia',status:'c',km:28.9,term:'primăvara 2027 (contract: 20 mai 2027)',note:'Constructorul confirmă (4 dec.) că lotul nu se termină în 2026; mai sunt lucrări la nodul Spinuș.',src:P130('a3.html'),pts:[[47.22,22.22],[47.19,22.08],[47.15,21.92]]},
 // ---------- A4
 {id:'a4-tech',road:'A4',name:'A4 Alternativa Techirghiol: Constanța Sud – Olimp',status:'t',km:30.6,term:'în licitare',owner:'CNIR',note:'Licitația e derulată tot de CNAIR (transferul la CNIR suspendat în instanță); fără câștigător.',src:P130('a4.html'),q:'autostrada A4 Alternativa Techirghiol licitatie',pts:[[44.10,28.60],[44.00,28.57],[43.92,28.58],[43.87,28.60]]},
@@ -91,6 +90,7 @@ const OPEN = [
  ['A0',[[44.53,26.24],[44.49,26.27],[44.44,26.28]],'a0-l3'], // deschis 04.11.2026
  ['A0',[[44.44,26.28],[44.40,26.27]],'a0-l4'], // deschis 04.11.2026
  ['A1',[[45.17,24.58],[45.14,24.68]],'a1-s4'], // deschis 03.12.2026
+ ['A3',[[47.25,22.52],[47.24,22.40],[47.22,22.22]],'a3-sc'], // deschis 16.12.2026
  ['DEx16',[[47.11,21.81],[47.01,21.93]]],
 ];
 
