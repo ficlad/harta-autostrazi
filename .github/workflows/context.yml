@@ -1,0 +1,34 @@
+name: Descarcă drumuri și localități (OpenStreetMap)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  context:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Descarcă drumurile și localitățile din jurul șantierelor
+        run: node scripts/fetch-context.mjs
+      - name: Construiește stratul pentru hartă
+        run: |
+          if [ -f scripts/build-context.mjs ]; then node scripts/build-context.mjs && node scripts/build.mjs; fi
+      - name: Salvează
+        run: |
+          git config user.name "harta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data src index.html
+          git diff --cached --quiet || git commit -m "Actualizare drumuri și localități (OpenStreetMap)"
+          git pull --rebase
+          git push
