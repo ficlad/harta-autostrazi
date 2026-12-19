@@ -506,7 +506,7 @@ function rescale(){
 // ---- context lângă șantierele în execuție: drumuri DN / DJ / DC și localități (© OpenStreetMap), încărcat la primul zoom
 let CTX = null, ctxLoading = false, ctxOn = true, ctxRaf = 0;
 const CZ = 2, CZJ = 3.5, CZL = 6;
-const CTXMIN = { p1: 2, p2: 2, n: 3, j: 5, p3: 5, l: 9 };
+const CTXMIN = { p1: 2, p2: 2.5, n: 5, j: 8, p3: 6, l: 12 };
 try { ctxOn = localStorage.getItem('harta-ctx') !== '0'; } catch(e){}
 function loadCtx(){
   if (CTX || ctxLoading || !ctxOn || k < CZ || typeof CTX_URL === 'undefined') return;
@@ -548,6 +548,11 @@ function placeCtxLabels(){
   const t = d3.zoomTransform(svg.node()), boxes = [], chosen = [];
   const hit = b => boxes.some(q => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]);
   for (const c of CITIES){ const q = proj([c[2], c[1]]), x = t.applyX(q[0]), y = t.applyY(q[1]); boxes.push([x - 4, y - 18, x + 8 + c[0].length * 7.5, y + 4]); }
+  // numele nodurilor rutiere și localitățile de capăt ale lotului selectat au și ele întâietate
+  const sr = svg.node().getBoundingClientRect();
+  gJunc.selectAll('text:not(.off)').each(function(){ if (k < JZT) return; const r = this.getBoundingClientRect(); if (r.width) boxes.push([r.left - sr.left - 2, r.top - sr.top - 2, r.right - sr.left + 2, r.bottom - sr.top + 2]); });
+  gJunc.selectAll('circle').each(function(){ if (k < JZ) return; const r = this.getBoundingClientRect(); if (r.width) boxes.push([r.left - sr.left - 2, r.top - sr.top - 2, r.right - sr.left + 2, r.bottom - sr.top + 2]); });
+  gEnds.selectAll('g.endpt').each(function(){ const r = this.getBoundingClientRect(); if (r.width) boxes.push([r.left - sr.left - 2, r.top - sr.top - 2, r.right - sr.left + 2, r.bottom - sr.top + 2]); });
   for (const o of CTX.labels){
     if (k < CTXMIN[o.z]) continue;
     const x = t.applyX(o.x), y = t.applyY(o.y);
