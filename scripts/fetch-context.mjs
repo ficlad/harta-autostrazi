@@ -24,26 +24,40 @@ function lotLines(s) {
 }
 const around = line => `around:${RAD},${line.map(p => `${p[1].toFixed(4)},${p[0].toFixed(4)}`).join(',')}`;
 
-const EPS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
+const EPS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function overpass(q) {
   let last;
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 8; i++) {
     const ep = EPS[i % EPS.length];
     try {
       const r = await fetch(ep, { method: 'POST', body: 'data=' + encodeURIComponent(q), headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'harta-autostrazi (github.com/ficlad/harta-autostrazi)' } });
-      if (!r.ok) throw new Error(ep + ' ' + r.status);
-      return await r.json();
-    } catch (e) { last = e; console.log('Overpass eșuat:', e.message); await sleep(8000 * (i + 1)); }
+      const txt = await r.text();
+      if (!r.ok || txt[0] !== '{') throw new Error(ep + ' ' + r.status + ' ' + txt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 160));
+      return JSON.parse(txt);
+    } catch (e) { last = e; console.log('Overpass eșuat:', e.message); await sleep(6000 * (i + 1)); }
   }
   throw last;
 }
 
 const lots = SEGMENTS.filter(s => s.status === 'c');
 const ways = new Map(), places = new Map();
-const BATCH = 4;
-for (let i = 0; i < lots.length; i += BATCH) {
-  const part = lots.slice(i, i + BATCH);
+const OUT = new URL('data/raw/context.json', ROOT);
+// reia de unde a rămas: loturile deja descărcate (în ultimele 30 de zile) nu se mai cer
+let done = new Set();
+try {
+  const old = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+  if (old.lots && (Date.now() - Date.parse(old.d)) < 30 * 864e5) {
+    done = new Set(old.lots); old.ways.forEach((w, i) => ways.set(w.id || 'o' + i, w)); old.places.forEach((p, i) => places.set(p.id || 'o' + i, p));
+  }
+} catch {}
+const save = () => fs.writeFileSync(OUT, JSON.stringify({ d: new Date().toISOString().slice(0, 10), lots: [...done], ways: [...ways.values()], places: [...places.values()] }));
+const todo = lots.filter(s => !done.has(s.id));
+console.log('de descărcat:', todo.length, 'din', lots.length, 'loturi');
+const BATCH = 2;
+let failed = 0;
+for (let i = 0; i < todo.length; i += BATCH) {
+  const part = todo.slice(i, i + BATCH);
   const st = part.flatMap(lotLines).filter(l => l.length > 1).map(l => {
     const a = around(l);
     return `way["highway"~"^(trunk|primary|secondary|tertiary)$"](${a});
@@ -51,18 +65,20 @@ way["highway"="unclassified"]["ref"](${a});
 node["place"~"^(city|town|village)$"](${a});`;
   }).join('\n');
   const q = `[out:json][timeout:180];\n(\n${st}\n);\nout tags geom qt;`;
-  const j = await overpass(q);
+  let j;
+  try { j = await overpass(q); } catch (e) { failed++; console.log('sărit:', part.map(s => s.id).join(', ')); continue; }
   for (const e of j.elements) {
     if (e.type === 'way' && e.geometry && !ways.has(e.id)) {
       const t = e.tags || {};
       if (t.motorroad === 'yes' && t.highway === 'trunk') continue; // drumurile expres sunt deja pe hartă
-      ways.set(e.id, { h: t.highway, ref: t.ref || '', n: t.name || '', g: e.geometry.map(p => [r5(p.lon), r5(p.lat)]) });
+      ways.set(e.id, { id: e.id, h: t.highway, ref: t.ref || '', n: t.name || '', g: e.geometry.map(p => [r5(p.lon), r5(p.lat)]) });
     } else if (e.type === 'node' && e.tags?.name && !places.has(e.id)) {
-      places.set(e.id, { n: e.tags.name, t: e.tags.place, pop: +e.tags.population || 0, c: [r5(e.lon), r5(e.lat)] });
+      places.set(e.id, { id: e.id, n: e.tags.name, t: e.tags.place, pop: +e.tags.population || 0, c: [r5(e.lon), r5(e.lat)] });
     }
   }
-  console.log(`loturi ${i + 1}-${i + part.length}/${lots.length}: ${ways.size} drumuri, ${places.size} localități`);
+  part.forEach(s => done.add(s.id)); save();
+  console.log(`loturi ${i + 1}-${i + part.length}/${todo.length}: ${ways.size} drumuri, ${places.size} localități`);
   await sleep(3000);
 }
-fs.writeFileSync(new URL('data/raw/context.json', ROOT), JSON.stringify({ d: new Date().toISOString().slice(0, 10), ways: [...ways.values()], places: [...places.values()] }));
-console.log('Gata:', ways.size, 'drumuri,', places.size, 'localități');
+save();
+console.log('Gata:', ways.size, 'drumuri,', places.size, 'localități;', failed ? failed + ' grupuri sărite (rulează din nou)' : 'complet');

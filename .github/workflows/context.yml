@@ -20,15 +20,21 @@ jobs:
         with:
           node-version: 22
       - name: Descarcă drumurile și localitățile din jurul șantierelor
-        run: node scripts/fetch-context.mjs
+        run: |
+          for i in 1 2 3 4; do
+            node scripts/fetch-context.mjs | tee ctx.log
+            grep -q "complet" ctx.log && break
+            sleep 90
+          done
+          rm -f ctx.log
       - name: Construiește stratul pentru hartă
         run: |
-          if [ -f scripts/build-context.mjs ]; then node scripts/build-context.mjs && node scripts/build.mjs; fi
+          node scripts/build-context.mjs
       - name: Salvează
         run: |
           git config user.name "harta-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data src index.html
+          git add data/raw/context.json src/ctx.json
           git diff --cached --quiet || git commit -m "Actualizare drumuri și localități (OpenStreetMap)"
           git pull --rebase
           git push
