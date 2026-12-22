@@ -146,6 +146,21 @@ const direct = {};
 for (const [oid, [ids]] of Object.entries(MAP)) for (const id of ids) (direct[id] ||= []).push(+oid);
 
 const lots = {}, stat = { cestrin: 0, osm: 0, schematic: 0 };
+// lot deschis doar parțial: câmpul open (linie schematică [lat, lon]) marchează porțiunea deschisă, care trece în rețeaua deschisă
+const partOpen = [];
+function splitOn(paths, O, near = 1.2) {
+  const cum = cumOf(O), inn = [], out = [];
+  for (const P of paths) {
+    let cur = [], st = null;
+    for (const p of P) {
+      const [t, d] = onLine(p, O, cum), k = d <= near && t > 0.0001 && t < 0.9999;
+      if (st !== null && k !== st) { cur.push(p); (st ? inn : out).push(cur); cur = []; }
+      cur.push(p); st = k;
+    }
+    if (cur.length > 1) (st ? inn : out).push(cur);
+  }
+  return [inn.filter(P => P.length > 1), out.filter(P => P.length > 1)];
+}
 for (const s of SEGMENTS) {
   const S = s.pts.map(([la, lo]) => [lo, la]);
   const want = lenOf(S);
@@ -174,7 +189,8 @@ for (const s of SEGMENTS) {
     if (c.reduce((a, P) => a + lenOf(P), 0) >= 0.5 * want) { got = DETAIL ? cl : c; src = name; }
   }
   if (!got) { stat.schematic++; continue; }
-  const paths = DETAIL ? finish(got) : finish(stitch(dedupe(got), S));
+  let paths = DETAIL ? finish(got) : finish(stitch(dedupe(got), S));
+  if (s.open) { const [a, b] = splitOn(paths, s.open.map(([la, lo]) => [lo, la])); partOpen.push(...a); paths = b; }
   if (!paths.length) { stat.schematic++; continue; }
   stat[src]++;
   lots[s.id] = { p: paths, e: ends(paths, S), s: src };
@@ -183,6 +199,7 @@ for (const s of SEGMENTS) {
 // rețeaua deschisă: CESTRIN + autostrăzile OSM noi (care nu se suprapun cu CESTRIN sau cu loturile)
 const openedPaths = [];
 for (const o of OPENED) if (lots[o.id]) { openedPaths.push(...lots[o.id].p); delete lots[o.id]; }
+openedPaths.push(...partOpen);
 const lotPaths = Object.values(lots).flatMap(l => l.p);
 let open, extra;
 if (DETAIL) {

@@ -3,7 +3,7 @@
 const P130 = r => 'https://www.130km.ro/' + r;
 const SEGMENTS = [
 // ---------- A0
-{id:'a0-l1',road:'A0',name:'A0 Nord lot 1: DJ601 – DN1',status:'c',km:17.5,term:'aprilie 2027 (circa 10 km Corbeanca – DN1A – DN7 se deschid pe 21 decembrie)',note:'CNAIR a anunțat deschiderea a circa 10 km Corbeanca (DN1) – DN1A – DN7 luni, 21 decembrie, la ora 16; restul de 7,5 km spre A1 e la 86% (termen 15 aprilie 2027).',src:P130('a0.html'),pts:[[44.43,25.93],[44.50,25.96],[44.56,26.01],[44.59,26.05]]},
+{id:'a0-l1',road:'A0',name:'A0 Nord lot 1: DJ601 – DN7',status:'c',km:7.5,term:'aprilie 2027 (termen contractual 15 aprilie)',note:'Porțiunea Corbeanca (DN1) – DN1A – DN7, de circa 10 km, s-a deschis pe 21 decembrie; restul de 7,5 km, DN7 – A1, era la 86% (CNAIR, 17 dec.).',src:P130('a0.html'),pts:[[44.47,25.89],[44.50,25.92],[44.53,25.948]],open:[[44.526,25.943],[44.5418,25.9694],[44.57,26.03],[44.60,26.07]]},
 // ---------- A1
 {id:'a1-s2',road:'A1',name:'A1 Sibiu–Pitești secț. 2: Boița – Cornetu',status:'c',km:31.3,term:'2030',note:'A1 Sibiu–Boița e închisă 5 oct. – 19 dec. 2026 pentru lucrări în nodul Boița.',src:P130('a1.html'),pts:[[45.63,24.26],[45.55,24.27],[45.48,24.28],[45.42,24.31]]},
 {id:'a1-s3',road:'A1',name:'A1 Sibiu–Pitești secț. 3: Cornetu – Tigveni',status:'c',km:37.9,term:'2030',src:P130('a1.html'),pts:[[45.42,24.31],[45.35,24.38],[45.26,24.48],[45.17,24.58]]},
@@ -86,6 +86,7 @@ const OPEN = [
  ['A0',[[44.59,26.05],[44.57,26.15],[44.53,26.24]]],
  ['A0',[[44.53,26.24],[44.49,26.27],[44.44,26.28]],'a0-l3'], // deschis 04.11.2026
  ['A0',[[44.44,26.28],[44.40,26.27]],'a0-l4'], // deschis 04.11.2026
+ ['A0',[[44.53,25.948],[44.5418,25.9694],[44.587,26.0477]]], // deschis 21.12.2026 (lot 1, Corbeanca – DN7)
  ['A1',[[45.17,24.58],[45.14,24.68]],'a1-s4'], // deschis 03.12.2026
  ['A3',[[47.25,22.52],[47.24,22.40],[47.22,22.22]],'a3-sc'], // deschis 16.12.2026
  ['A3',[[46.84,23.36],[46.89,23.32],[46.93,23.29]],'a3-nm'], // deschis 18.12.2026
