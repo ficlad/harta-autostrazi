@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-26T11:17:02.580Z",
- "summary": "2 filmări noi, 3 știri noi, 0 grade de execuție actualizate",
+ "lastRun": "2026-12-27T11:27:24.823Z",
+ "summary": "3 filmări noi, 9 știri noi, 0 grade de execuție actualizate",
  "lots": {
   "a0-l1": {
    "videos": [
@@ -19,6 +19,20 @@
      "d": "2026-12-24"
     },
     {
+     "v": "u9o4vembX-k",
+     "t": "Imagini de la deschiderea traficului pe primii 10 kilometri din Lotul 1 al A0 Nord",
+     "c": "Euro24Info",
+     "h": "",
+     "d": "2026-12-23"
+    },
+    {
+     "v": "Hi4GyVVrFoY",
+     "t": "Primii 10 kilometri din Lotul 1 al #A0 Nord sunt acum deschiși circulației!",
+     "c": "Euro24Info",
+     "h": "",
+     "d": "2026-12-23"
+    },
+    {
      "v": "lTk6g7B6x7M",
      "t": "Autostrada A0 Nord Lot 1 | DN7 - DN1A - DN1 - DN7 | Decembrie 2026",
      "c": "Alin Alecu",
@@ -29,20 +43,6 @@
      "v": "GbfFUYS7gts",
      "t": "🔴 LIVE | Din Masina DN7 - DN1 A0 Nord - Lot 1 | 21.12.2026",
      "c": "GeorgeDinAer",
-     "h": "",
-     "d": "2026-12-21"
-    },
-    {
-     "v": "egDDV-oqtFg",
-     "t": "[21 DEC 2026] INAUGURARE SEGMENT DN1-DN1A-DN7 (10 KM) DIN AUTOSTRADA A0 NORD LOT 1!!",
-     "c": "Infrastructura Romania",
-     "h": "",
-     "d": "2026-12-21"
-    },
-    {
-     "v": "-T4MLZgiD9k",
-     "t": "Deschidere A0 Nord - Lot 1 | 21.12.2026",
-     "c": "Awesome Places ",
      "h": "",
      "d": "2026-12-21"
     }
@@ -67,7 +67,7 @@
      "d": "2026-12-21"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 90,
     "q": "",
@@ -128,25 +128,25 @@
    ],
    "news": [
     {
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTFZRXy1yajBoY0wxeDdXcm9Wcm9KVXpaOXpqTGpoVnFzR1ducW5uVS02V3lDajhEMmo0NExuXzVvSG51ODhZa2ZsTERlLTEwUUxKVWdlcGxaWTdtX0pVZlBObzByYml0WGtxNTM1Snh5M3hSbTJ1QXlKLWtLWmR5bXp5cE9wSThfSDVrdnlSUTU?oc=5",
-     "t": "Cristian Pistol: S-a redeschis circulația pe A1, între Sibiu și Boița",
-     "s": "tvrinfo.ro",
-     "d": "2026-12-18"
-    },
-    {
      "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZ1ZyTFpjQnRFNENpajI5MWw0RnJjYjZVSkJDWGZ0QWlaTmdXOWkxNERFWWhEUXJibXd4WjNGbGl6Y2VnbEhDSWxYT19MOGkwV3ptVzdhSEdycndNNHd0OTd0b1J5VVpHbkxRT2NvTHlpOXFYSTlsbGRaaTJzZ3prQmFNem5ta2o3NnRqVURkaXBxekJtaU1VVFNOYl9zS19NdVhhbmdMZUp4OWJuQjlMOURESGtXaG9TYlpVZ2tlNXRnQlZtdzVBWDZCX180eUVMYVI4d1VzWjNvdmNBTlVzcjhyV0FhZGw4bnJYR1hQZk02eHdVcDRNVHlEbGUxRHM2SnYyN29BMUY?oc=5",
      "t": "Autostrada A1 Sibiu-Boița s-a redeschis cu o zi înainte de termen",
      "s": "Economedia",
      "d": "2026-12-18"
     },
     {
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWtHN2JUZFVPeVFqcms2Vl9CNjFfNm94SUFLWXVPQ3RIU3BHYkpKUmRzNXpNall4RGFMMlBTSXQyeGJuZEgxZDNCQy1MUUVROFg3Nk42QzNXUWJnb2VheGhMV1BRMjFTNW9NT0RYbERnZHRzaEEtdExlU19xcEt2ZGp6XzFyM2stc2Uyb2pOd1R6YXZCV0tGcDl5QXdVN2xTLWFyZDd2WmVwdzE3MkU5ZmNMSEpBclR2WkttM1lHb2VrRXdqWGww?oc=5",
-     "t": "Circulația pe A1, între Sibiu și Boița, a fost redeschisă după două luni de lucrări",
-     "s": "Stirile ProTV",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYTBCSVBaaDB5a1N6aU1CMGpsVGM4NnpsQkItdnhzd2VkbTBqaUF1aGU5TWhxODduN3RlcV9NTzVpYW9uZlFuUWd4RGhPbHZwcXdFcll3QTNtX1BwSEg1aWJYNlhkX1o5TEM1cnl0Tl8yc2Juek91SkVCU3RrbTJTQzllc1lsUkYzT0l2LVhPMEg0U192NjBuMUZQUGQxS0FVMTBLbTM1ZG9KZEVzbFp3TWRFd0hHQVpIY1R3SzVnSWhIdjJJa3lnTm5PSUNHWXVWOWRhdGdyOA?oc=5",
+     "t": "Trafic reluat pe A1 între Sibiu și Boița, după finalizarea lucrărilor la pasajul din nodul rutier de la Boița",
+     "s": "Newsweek România",
+     "d": "2026-12-18"
+    },
+    {
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1lfbjJhWk9yXzN6alJNMmZXYjlhN3dDNmR0aTFZb2VvcUpkUjNwT05qZUNPNExEcDdJUUZqcTFmX2tGZWpadVhEdlVqbEZpSDQ5eHJOSkRwS1NoVzRvSTZsVDR4LXYwU19TcFJoSE5qY1p0NEtEbnRsa1lEQlgyM0djcktadDY0dklocWlfQmdneDhpWWR2RWRlMFp4YnpNTURFVVFiVXBZQzhuS2w5U0NLTl9pblY1M1E?oc=5",
+     "t": "S-a redeschis circulația pe A1, între Sibiu și Boița",
+     "s": "Profit.ro",
      "d": "2026-12-18"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 18.39,
     "q": "",
@@ -224,7 +224,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-12-07",
     "f": 22.58,
@@ -240,6 +240,13 @@
   },
   "a1-ld2": {
    "videos": [
+    {
+     "v": "xxPcRAZH0VY",
+     "t": "Tuneluri pentru urși pe autostrada A1: de ce nu au tăiat dealul? | Margina–Holdea",
+     "c": "Travel, tips for civil engineers....",
+     "h": "",
+     "d": "2026-12-26"
+    },
     {
      "v": "fu-YjLDxZbk",
      "t": "Șantierul Autostrada A1 Margina - Holdea | 21.12.2026",
@@ -274,13 +281,6 @@
      "c": "Infrastructura Romania",
      "h": "",
      "d": "2026-12-22"
-    },
-    {
-     "v": "DJ3v1xBRUo4",
-     "t": "A1 Margina – Holdea: aproape 87%! Autostrada se apropie de final",
-     "c": "Zetu Harrys",
-     "h": "",
-     "d": "2026-12-22"
     }
    ],
    "news": [
@@ -297,13 +297,13 @@
      "d": "2026-12-23"
     },
     {
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWl8zVlNFaXZTVlZuNzVMVHBqc2dSSmRhelhpQUVSdFEzN2dkbVdGM1FUS1F2aUtKYW8tWUJ3QUZ4RDFJWkdnSE9GNDZRNXdvYmhLd2Y3a1lHZExtV1ZvejlYaXdRS1VyX2FVVXN3Zzloak9OR3FLYjlKNFJYMlBuZVBFd0Y4TG81TVFIeXBmX2JMb0t6V0FjN3ZuQXFEb3NaVnZXenJfV1ZUdi1xSlJSRHh0S3l5RTk0cG95MEo4TUd2MElMdC1EQmVHSnhOaDVoSVNwZ1pWbkVHcjdUaVE4?oc=5",
-     "t": "Autostrada A1 Margina–Holdea a ajuns la 87%! Când vom circula neîntrerupt pe autostradă de la Nădlac la Boița",
-     "s": "Radio România Reșița",
-     "d": "2026-12-22"
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04OVhUNGxpY3pPOWRMVWRXb2RLLUxySTNYVTgxeXN0VGhLXzJPRXRCVU5HNTR4MHhWcWhPZ3F6aWphbGFzTzV6eWFuSlh5STlSTlRrZUE4alY2UEFneHNMakxicmRzWFpSckFScWVSNG5Vblo3cUtEZi1rMXQ?oc=5",
+     "t": "FOTO | Șantier autostrada A1 Margina-Holdea",
+     "s": "Aradon",
+     "d": "2026-12-23"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 87,
     "q": "aproape",
@@ -380,7 +380,7 @@
      "d": "2026-12-20"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -441,7 +441,7 @@
      "d": "2026-12-20"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-10-05",
     "faza": "proiectare (fără autorizație de construire)",
@@ -510,13 +510,13 @@
      "d": "2026-12-16"
     },
     {
-     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNREdqUzJjZDZwWkl5ckI3enNxSFpzTW93UHBqcEg3N3VITGlnUi1UUk82V1JWWm9zc01tdklhcU9ncVBQQjJCdm9rZmF4SmdpN2dpa2tnUDJxNWpWM2VJWXhCbFlzV3dPcUtqaFcxeUpfM244TkxzQ0NyQ0FBWTFSUV9wS1A2NXVhaC01TjItQ0dYY0cya1hmTnFuaGNKS1J3U2hMcjlPM0ZTZ2p4dm9LNG1oMlBEUUpmWkpHRklqNjMtNVA2WXNDTVAtUWJlbTVuVFktSlhjYUFvQmhUTUl0Y3Z3Um1vVDNxSVVBQ094emtFZDRDNktKcE1id9IBhgJBVV95cUxPVm9NOVcwdTJNcGpGdFBFc24tMTNJaW9TZldKQ0haRFROcklDeVFVWkJsbUxRRWFoU3MwWW9XeGJHb3prM2RrZHVWcFBDcW5Genk2WkdHcUlmZDYwQWNGQkRTcjhnaXFJNExkQXJUQ3A5V1pSTWY1TXc4N1VvcXd0eFVNdWd0dWlDN1NLUFkweTV1b281M1NIbGUtLXJEQWFUQUlLOUFxVGY4NmVWV1Z2aEpDWmplWlZOcXpudGlaTzhYWWdHenZsUEktVHZkOU05Z0J4dUxfTHdPeDBuVldGYk5TTnkzaTVPYmktTXZoS2ZLdWszQU9NZzlWUFhXS3dnQzVha05R?oc=5",
-     "t": "Se deschide secțiunea Suplacu de Barcău - Chiribiș a A3. România depășește 1.500 de kilometri de drumuri...",
-     "s": "Digi24",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZbE4xSEdEeEc3dEdfUGd3azVNSGluTGlWVXI4ZzFSeVAtZzZzSzYyT0lHM2d0RjkyNmQyY1hhTktxbDEyZlR4aHdueE41cGNZS0NZZl9EM0hWZ0pDbFpDQ3RmV3hPQ3VjVUVpb0NGbHVNNVplZDM40gF8QVVfeXFMT0hQSDRodjFOdm40ZVZXbVRYSkF5S3d3UFlsZlVkcjdEMEFkM3AxRFI5Q3o4QjZ5enpBdzBpWVIxOFpWVGIyZGxBUlBkdXd1U19XYm51NzJxSVJudDA3SDN5MXdIM21oWFdEdkd0Zmc1MGx5bmF4UkluUnBsQg?oc=5",
+     "t": "VIDEO Autostrada A3 Transilvania: A fost deschisă circulația pe secțiunea Suplacu de Barcău – Chiribiș",
+     "s": "Economica.net",
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 98,
     "q": "peste",
@@ -551,7 +551,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l1": {
    "videos": [],
@@ -575,7 +575,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l2": {
    "videos": [],
@@ -599,7 +599,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l3": {
    "videos": [],
@@ -623,7 +623,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l4": {
    "videos": [],
@@ -641,7 +641,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l5": {
    "videos": [],
@@ -665,7 +665,7 @@
      "d": "2025-07-08"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a6-l6": {
    "videos": [],
@@ -689,7 +689,7 @@
      "d": "2026-12-04"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a7-bp1": {
    "videos": [
@@ -756,7 +756,7 @@
      "d": "2026-12-23"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 84.4,
     "q": "",
@@ -819,7 +819,7 @@
     {
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTFnU29KSHVaMXN3bkdHal85NzFHcWI1eXkwOWtGMFJ6bVlkSmxkWGNSdkx6RHFYdlRQSGgzN04tcEhSd1hMNGlHd0UxZ2dOeDhqWEg3NEtaLTFPcmNRT09DNVprWFdoeGNocHZTdXNCdm11M0VFbEdRaXQ2dGQ1RHpaMDFPVURTNTRjdHdpVGNpNjhfVVVaOUM1bDFJZlZNcUF4aGNUZWFQczA?oc=5",
      "t": "De la Roman la București se circulă pe 340 km de autostradă. Când ajunge A7 în județul Iași?",
-     "s": "APIX",
+     "s": "Apix.ro",
      "d": "2026-12-24"
     },
     {
@@ -835,7 +835,7 @@
      "d": "2026-12-23"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 75,
     "q": "",
@@ -914,7 +914,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 65,
     "q": "",
@@ -958,7 +958,7 @@
      "d": "2026-11-24"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -984,25 +984,25 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMzd0dHVhSjhOa29GUnJCLTAwOVg2ejdXODdsb3hzclhmMERKcy1ZbExlTHp4MmdFenZWQXVldVhNOUF0WVM4bk5iUHJLVXptcmtsQkRoNy1PRmo1YXZScDctZlpENTFLdkh1eFlPUnppUGFjcG0xTldPYU45Q2pURWFkbFNZcVdOMVFJS2p3eXZ6TzZORjloZGhUR1ZXdk5aNGtudG1jZGpTX1BqSF9xMS1QdmdsZGY0cHdjdmh0NUZqSFMyYkNUR1hZODZ2c09UX1puQ0lPWDNSc1ItaTE5b1pR?oc=5",
+     "t": "Autostrada A7 Pașcani–Suceava: ordinul de începere, posibil în ianuarie 2027",
+     "s": "Economedia",
+     "d": "2026-12-26"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORmpKb2JCc2I3UXJ5UFFQNTlZaWFxcXVXY1hIc3IzdFZaeWhKMzgybVpQUEUzMEtKcENoTWVydkhWc29aaDFQbDNCb2dhUm9aWXVZcTVYVjhWcVdCRVlaeHZPUC1DSklrMzhJWDY0NVBEWTVRVDIwckdreXJ1V29QMFdqRi16NG9NLUZURUw3RU84UW9FT0FLVkNxWndVUFdWV1Z6N185YTRpWnRTcU5zRUtlcjNfeFQzb0pMWU5XUlpqZlF1eGR2cENPSXRNR0ViNVpJbVFyeWNvSmpEb1M0QXBqbjFSZXRJYWdhcVJhRTg0ZHhteW0tYVNVYmZiSGNaSG15Wll5R0t4TG1jTnQ1cXNlX1M?oc=5",
      "t": "S-a dat ordinul de începere a lucrărilor la A7 Pașcani–Suceava. Șoldan: ”Începe, în sfârșit, vindecarea unei răni vechi a județului Suceava”",
      "s": "- Obiectiv de Suceava",
      "d": "2026-12-26"
     },
     {
-     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ2FNQXBlMmdETDhHUktnVEpWbVZZZFpkbnIzOVRta01VanlfczJsLTNjQjZPcUlmRmlhcVZsTEozVDk3OWpRZUVoWXFSTng3QzhWR1RBb0k3MlZrQmpqOWF1VjRFbTRQRlNsU291ZW9LZ29WMTBvWGlYbEk5UGQyNXFoX3kzNkJyVEViNTJRMENyNFRaN05zdmN5VEtUdHJnN1FCSWZ3Y3pOLWl3S19sVmpkMk1DZTktclEyS0VYNXdBV0sxRFJsSUFfQU9QQ25TSGFqS2N0R2tIN0pFVDlhMHl3Q1RKUWdxS2NlTHlTRm9pVlpWOVVkZ2RYeGE?oc=5",
-     "t": "CNAIR contrazice anunțul lui Gheorghe Șoldan. Ordinul de începere pentru Autostrada A7 Pașcani–Suceava nu fusese emis în Ajunul Crăciunului",
+     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ2NGcHlmVUE5RWU3M0JPS3pDTEFjSzB4MU5mZjZTUUJBQ3VYLWZaQkxxTUhhSlB2d2VQbFZKV0IxeDR1MFpWRDlKSkxsSUdBUDMxN3RBeU5lNm1SZmo4bElRSGdCd3djUk9IMnlVZVNfOUFNbklnWE8tZHRlek80VEtmcHoxZy1PNlZNenV2ai1ZckhkX1QtaWNuRDFvbFcxQUxCYVFpVzZfYUMxWWZoWUl4eTZaak9OdHFJUmpab1I2VW4wWThsVjU3UEk3MDk4VDdnT1YxSWxCUzlLcEJMUHY1UGM3TE5TSGQ3RTdkbnVCSGdNWmtGWWU0VQ?oc=5",
+     "t": "Gheorghe Șoldan își cere scuze după anunțul greșit privind Autostrada A7 Pașcani–Suceava. Ordinul de începere ar putea fi emis în ianuarie",
      "s": "Știrea Sucevei",
-     "d": "2026-12-25"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbkpjTWdBZW9aNHhWaURKOEMxcUV4bzdMeHBDNW1IdDBIX2xyX1R6WTMzbi1nVEczZjFWMThleXMySy1VODdmWVZGT0ZlWE55dnlFX1M3WDlzeVk5dlVtQnBQS2k4Q2lQQlptYTlQZWctaGpkYl9vSzQxelE1M2EwVEY4eEhFNmd1R0pHc0d5VjFGbEFLVWJpcTNmaVNVRkNYSndZWk1LY2tNSUVaeTh3NnM2REhMdTRwTXhmRlpXLWs5ZWF2RkdDZzlGc2ZJdmtZUW1sS3dLaUo2aGFzNTlKQkhCS1RkODhVUUxNaVh5OWhoM1gwTXE4VDlnYThHcTZjTEF6Y0hWS3pHQzZC?oc=5",
-     "t": "CNAIR: UMB nu a primit ordinul de începere pentru Autostrada A7 Pașcani–Suceava",
-     "s": "Economedia",
-     "d": "2026-12-24"
+     "d": "2026-12-26"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1046,7 +1046,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1078,7 +1078,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1110,7 +1110,7 @@
      "d": "2026-11-04"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1185,7 +1185,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1221,7 +1221,7 @@
      "d": "2026-11-09"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1253,7 +1253,7 @@
      "d": "2026-12-15"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1294,21 +1294,27 @@
      "d": "2026-12-09"
     },
     {
-     "v": "IwWTyGqpK-Q",
-     "t": "A8: Teste de rezistență pentru grinzile podurilor de pe lotul Joseni–Ditrău",
-     "c": "Zetu Harrys",
-     "h": "",
-     "d": "2026-11-18"
-    },
-    {
      "v": "C_RX5C96Flc",
      "t": "Autostrada A8 Joseni–Ditrău: grinzile podurilor, testate până la rupere. 18.11.2026",
      "c": "CNIR",
      "h": "",
      "d": "2026-11-18"
+    },
+    {
+     "v": "IwWTyGqpK-Q",
+     "t": "A8: Teste de rezistență pentru grinzile podurilor de pe lotul Joseni–Ditrău",
+     "c": "Zetu Harrys",
+     "h": "",
+     "d": "2026-11-18"
     }
    ],
    "news": [
+    {
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSTJvZkp6VjhQVHlzT0J6ZGkxekZrUGpCWU10a2dKV3BaWXltUTRsdmNzbXR4ZV9zS2ZjazlIYVgwM0NIaUtjV0thR0hURFFFcllmTHp5a0NJSXlRa09QN0dLSEFfN0JBQ0sxS0hQeXh3MDhQTy1KLU5Zck04UXdSNnhsUlRvb0JlcFItY01faTRZSjFKV1NwOVdFeHBtenVyT3N5ZV93Wm9ON1BJRmtxTFNqT2xoMGV3YncwcjBEckZnbV92V2ctejhDNklxQmpJeV9JVWxTc0dwVi13YklSTnNlRHZocUpMSVR5bNIB7AFBVV95cUxNSmR6RE9tVElxM0JEM1ppMms3UUFuZHUyOTNCRTg0R2VqVjd6NGw2MDloRDJfQm92TUt5OFR4VzZ3TUpRM3pKN0hDM3dvcUZRYXpFLWk1VnVnX0J2WmtQWTYzREVTNGpNbUlGYm5tZ1lvYWdUTEwyWTlRSW90blpKRnI0cDl0Z3FVQm03ZFlRaXdfQzV3eHRaQ0xvOHZWc0ZzYmRMek1VT0ZEcHVsRlpDZnh1VUVuUzJtd3JoMVBaMEt2OHlrZTlNUzZIRmtSZ0hfM3g3a0VOSWh5TzNWMzdXWWJzMmYxTzh0SnQ0Zw?oc=5",
+     "t": "A început montarea primelor grinzi pe A8 Târgu Mureș-Târgu Neamț, lotul 1D Joseni-Ditrău. Când vor…",
+     "s": "Gândul",
+     "d": "2026-12-21"
+    },
     {
      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUJkRlAwRkhfbXhDY2llaW5ySTg5QU5pSktZVnQ5d01wYTd1Yi0tSElzNGt5cmY4U21mWGFuWEE4Q1N6aDRlYWEwOVFSaGpMT0NBWTFYcDMtdF9pT0k0Y05UYmFydkhHVGVIT2dfdF9KRURtdUVoV3k4aW94eDNhZmF3T2tSM2V1bVJrZDZpMU9ZWDlHMjdHZlFxVE9xRk0tcURzcWVhM0JrRjItWkdpZFJvSXlpdkptVnlRQUF1dm1yc2JBZ3YzSVE2bUU0blkwVG9vNg?oc=5",
      "t": "Autostrada-Unirii-A8-Joseni-Ditrau-768×597-1",
@@ -1320,15 +1326,9 @@
      "t": "Autostrada A8: Lucrările pe lotul Joseni–Ditrău au ajuns la 20%. A început montarea primelor grinzi",
      "s": "Punctul",
      "d": "2026-12-13"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVA5cWtNU2tlTXNTZWgzNFIzdDB5UkxTRFYyWVBseU53NldscXdGdTFpQWRNcUY0SjVLTllrX0g3eFgwV05uTXJPTU4tdmtLamphN3dqazZWY0lzRFlMWks5VTVjZ1lpb0FCWDZ1YnU0RVVrYTFLbl9iWVZqMUNkWDYxcDVzNjFlNEpvc2RGMkRkV0FhY3dhSm4wTHcxTWNwN1hzQmcyQWhMTjQ0TlhWdDduTFJ6Z2tRc0dNVXlUUWx3QQ?oc=5",
-     "t": "Ritm sustinut pe A8 Joseni – Ditrau: Danlin XXL atinge 20% progres fizic dupa patru luni de lucrari",
-     "s": "Cine construieste?",
-     "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 20,
     "q": "",
@@ -1360,7 +1360,7 @@
      "d": "2026-10-23"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-10-19",
     "faza": "proiectare întârziată: perioada de proiectare (14 luni) expirată la 31 aug. 2026, PTE neaprobat, întârzieri de până la 278 zile; certificat constatator negativ CNIR (retras din SEAP, constatările rămân valabile)",
@@ -1392,7 +1392,7 @@
      "d": "2026-11-21"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1424,7 +1424,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1495,11 +1495,11 @@
     {
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDQtN0hjeDM1MEctSE9zSzBmSHhSaFBGOVJUeUhMeVI1ekhUVmN5TXR2ckNjSEZYbzM0UmQ0RUROTHA2NE5xN2dWZEl5dXRLeTM4RWFtTElNSkpEU2V3akY0VXhSQjJfYk15QzZWb2RTYm94QjdvekowZDFZd0d6dEZzWEh1N0dwc3cxemlPMmhnOFJsanNXUWR5b0ZBNVQzc2xDWkMxeEFWZzhDN1ZYSFJiOWN3aGdncTMwNktJeGdEdmlsM3d6QQ?oc=5",
      "t": "UMB vrea să evite E85 pentru aprovizionarea șantierului A8 de la balastiera Moțca: pe unde vor circula camioanele",
-     "s": "APIX",
+     "s": "Apix.ro",
      "d": "2026-12-17"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 14,
     "q": "",
@@ -1534,7 +1534,7 @@
     {
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDQtN0hjeDM1MEctSE9zSzBmSHhSaFBGOVJUeUhMeVI1ekhUVmN5TXR2ckNjSEZYbzM0UmQ0RUROTHA2NE5xN2dWZEl5dXRLeTM4RWFtTElNSkpEU2V3akY0VXhSQjJfYk15QzZWb2RTYm94QjdvekowZDFZd0d6dEZzWEh1N0dwc3cxemlPMmhnOFJsanNXUWR5b0ZBNVQzc2xDWkMxeEFWZzhDN1ZYSFJiOWN3aGdncTMwNktJeGdEdmlsM3d6QQ?oc=5",
      "t": "UMB vrea să evite E85 pentru aprovizionarea șantierului A8 de la balastiera Moțca: pe unde vor circula camioanele",
-     "s": "APIX",
+     "s": "Apix.ro",
      "d": "2026-12-17"
     },
     {
@@ -1550,7 +1550,7 @@
      "d": "2026-11-07"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-10-09",
     "faza": "proiectare (diagnostic arheologic; pregătire șantier pe primii 5,5 km, legătura A8–A7)",
@@ -1582,7 +1582,7 @@
      "d": "2026-12-09"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1657,7 +1657,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1725,7 +1725,7 @@
      "d": "2026-12-24"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1800,7 +1800,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 80,
     "q": "",
@@ -1836,7 +1836,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a9-jm": {
    "videos": [],
@@ -1860,7 +1860,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z"
+   "checkedAt": "2026-12-27T11:27:24.823Z"
   },
   "a13-l1": {
    "videos": [
@@ -1927,7 +1927,7 @@
      "d": "2026-12-06"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 29.46,
     "q": "",
@@ -1988,6 +1988,12 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUFrMUktM1dOMnhXMVZmMV9MaGtYV01oUnlZSlJTSG92UkU1a3JlZDBNM3puU25Ed0ZKN1lRNm9WSW5kUlZEcXBoQ19CWGVudElXdUxhSFAzX0pHNlBZNTl2c3Vfbk9HRHJCVzdoOEE2cHdMbld0cGdwckhka2tpOUZvdl9OSHZyRXZVYzYwS3g4UTVaeFliOE5NUmNoazhrcjNvekd0d3JobFY4a05rT3VHYXhvZnNiODlWTGlZVHBFMFJZOVJyV0hPeVc3UTJDX3lpMjVyS2MxZlR2UFpENXNJZlZabkI4YmdET0paLUw?oc=5",
+     "t": "Lucrările avansează pe autostrada A13 Sibiu–Făgăraș. Loturile dintre Avrig și Sâmbăta de Sus au trecut de 56 la sută / video",
+     "s": "Ora de Sibiu",
+     "d": "2026-12-07"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYk8zLWF4bFdzUkI0WUJvcE9jOVNTUk1ranZCTFFSZEk2c1RCd2d3VWZFb0JfLW9ETS1obWR2UTVxNFdQeTJwcXlSRWZFNmlCbEVkMVM4Y19SeHhFWDd5Y09FbUVmbVM2cWpkNHZMc2lXY29xQWxNa0QyTnNzMHNwNXI0NWRuNXgwV1JhZVItTkJHcDNZNjJ0NXAwVHlIY1FqemVNSlpGZS1MaVJSUGI5aVYwcE0tdElZa2xmVnpEekRsYXdGOUswT09PTUZNY1RNZEZCekdXMVdyY2xhZWFVTkc5MTJKVjZodUFFekFyZk1QSV9K?oc=5",
      "t": "Imagini de pe loturile A13 dintre Avrig și Sâmbăta de Sus, în noiembrie 2026",
      "s": "Ora de Sibiu",
@@ -1998,15 +2004,9 @@
      "t": "Trei autorizații încă în așteptare pentru A13 Sibiu – Făgăraș",
      "s": "",
      "d": "2026-12-07"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aYWlCbnA0VTdRM1FZVVY5N1RWZHJsTFVzbkhlUTJwTGJXU2o0Q0lCeUdfSlNncGxsQ2REek9XOEltMjdDb19ORHhRMkItei1adWJnNFloaVZWMWlJX3hwNFE4d19YWl9qVmdqTXc5b0lSMVh1MUlYNEpHbGg1TVk?oc=5",
-     "t": "Autostrada A13 Sibiu – Făgăraș: Statul român are de emis încă trei autorizații de construire pentru trei tronsoane",
-     "s": "",
-     "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 56.1,
     "q": "",
@@ -2067,6 +2067,12 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUFrMUktM1dOMnhXMVZmMV9MaGtYV01oUnlZSlJTSG92UkU1a3JlZDBNM3puU25Ed0ZKN1lRNm9WSW5kUlZEcXBoQ19CWGVudElXdUxhSFAzX0pHNlBZNTl2c3Vfbk9HRHJCVzdoOEE2cHdMbld0cGdwckhka2tpOUZvdl9OSHZyRXZVYzYwS3g4UTVaeFliOE5NUmNoazhrcjNvekd0d3JobFY4a05rT3VHYXhvZnNiODlWTGlZVHBFMFJZOVJyV0hPeVc3UTJDX3lpMjVyS2MxZlR2UFpENXNJZlZabkI4YmdET0paLUw?oc=5",
+     "t": "Lucrările avansează pe autostrada A13 Sibiu–Făgăraș. Loturile dintre Avrig și Sâmbăta de Sus au trecut de 56 la sută / video",
+     "s": "Ora de Sibiu",
+     "d": "2026-12-07"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYk8zLWF4bFdzUkI0WUJvcE9jOVNTUk1ranZCTFFSZEk2c1RCd2d3VWZFb0JfLW9ETS1obWR2UTVxNFdQeTJwcXlSRWZFNmlCbEVkMVM4Y19SeHhFWDd5Y09FbUVmbVM2cWpkNHZMc2lXY29xQWxNa0QyTnNzMHNwNXI0NWRuNXgwV1JhZVItTkJHcDNZNjJ0NXAwVHlIY1FqemVNSlpGZS1MaVJSUGI5aVYwcE0tdElZa2xmVnpEekRsYXdGOUswT09PTUZNY1RNZEZCekdXMVdyY2xhZWFVTkc5MTJKVjZodUFFekFyZk1QSV9K?oc=5",
      "t": "Imagini de pe loturile A13 dintre Avrig și Sâmbăta de Sus, în noiembrie 2026",
      "s": "Ora de Sibiu",
@@ -2077,15 +2083,9 @@
      "t": "Trei autorizații încă în așteptare pentru A13 Sibiu – Făgăraș",
      "s": "",
      "d": "2026-12-07"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aYWlCbnA0VTdRM1FZVVY5N1RWZHJsTFVzbkhlUTJwTGJXU2o0Q0lCeUdfSlNncGxsQ2REek9XOEltMjdDb19ORHhRMkItei1adWJnNFloaVZWMWlJX3hwNFE4d19YWl9qVmdqTXc5b0lSMVh1MUlYNEpHbGg1TVk?oc=5",
-     "t": "Autostrada A13 Sibiu – Făgăraș: Statul român are de emis încă trei autorizații de construire pentru trei tronsoane",
-     "s": "",
-     "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 56.86,
     "q": "",
@@ -2164,7 +2164,7 @@
      "d": "2026-12-08"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 48.54,
     "q": "",
@@ -2197,7 +2197,7 @@
      "d": "2026-10-27"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "d": "2026-10-02",
     "f": 0,
@@ -2233,7 +2233,7 @@
      "d": "2026-11-18"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2308,7 +2308,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": 99,
     "q": "",
@@ -2352,7 +2352,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2384,7 +2384,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2416,7 +2416,7 @@
      "d": "2026-09-30"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2445,7 +2445,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2478,7 +2478,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2511,7 +2511,7 @@
      "d": "2026-11-26"
     }
    ],
-   "checkedAt": "2026-12-26T11:17:02.580Z",
+   "checkedAt": "2026-12-27T11:27:24.823Z",
    "progress": {
     "p": null,
     "q": "",
