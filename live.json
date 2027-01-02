@@ -1,6 +1,6 @@
 {
- "lastRun": "2027-01-01T13:13:17.464Z",
- "summary": "3 filmări noi, 5 știri noi, 2 grade de execuție actualizate",
+ "lastRun": "2027-01-02T11:46:34.214Z",
+ "summary": "0 filmări noi, 4 știri noi, 3 grade de execuție actualizate",
  "lots": {
   "a0-l1": {
    "videos": [
@@ -67,7 +67,7 @@
      "d": "2026-12-21"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 90,
     "q": "peste",
@@ -146,7 +146,7 @@
      "d": "2026-12-18"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 18.39,
     "q": "",
@@ -224,7 +224,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-12-29",
     "f": 22.58,
@@ -285,6 +285,12 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQVmhEZktzUV8wSVI5cVZMQ21udjdlYW1JNVRkRGFsbi1uMVBTb2Zib0p5S3M5X0NRTkFsLXBJQVBGc0N2M2tFbVd1QXlWUXVCZlJzMG5hODdfRnlxamNpcGhERmI3S2Q0enM2LXdHZm5xOXVtTjFKVVlFTU1pdHpKeVp3aFVoeTlCbUxhNGxiSHA2WUJSSGxiN2hCb0tYdTRZNm5PUFpHU1ZSQVdqdDY0dURSaWhPNE4wMVp5ZDNfZ3NCVWROSmtFN3VwRmgxRXZiTTVKQVFjUXA4eFlBLVJsTDJKWVlHUzFxRzA3cFlIRkRxRFpUN2NLb0pBQTNwMG9NcnBvc1R1X2VjWXgxejRUR0ZGYTlYLTJ3NDdFcVR6bF9IekU?oc=5",
+     "t": "CNAIR pregătește angajări pentru tunelurile de pe A1 Lugoj – Deva",
+     "s": "Economedia",
+     "d": "2027-01-02"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVlMQUt5VG5NVkdWWmpxRV94X0VicjQzc19FWjN1aWU1VUdzRlEybUcyanFOZ1c3N3YtTGlMc09RZC1GQUlnVzVNcjdhTnNjY09PSmhsX1A0TWozV3d3czVKbVZLSmJjWUFJUzZwX3hqeFZLOGx0b2lPUUhlaDdlTlBzRWFRZFF3QklXU2lqWFhsUTJxNUpKMmV0T21EUkpkLUN2cWJqdlBpeUtjSXZGTHM4ek1QeTRPM1RUOUV6bzFrODZu?oc=5",
      "t": "Autostrada A1, lotul Margina–Holdea: O noua autorizatie de construire pentru instalatiile tunelurilor",
      "s": "ARENA Constructiilor",
@@ -295,15 +301,9 @@
      "t": "UMB si Euro-Asfalt continua lucrarile pe A1 Margina – Holdea inclusiv in perioada sarbatorilor",
      "s": "Cine construieste?",
      "d": "2026-12-24"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYnl5TGU2SV91SmRJNHZmRm5LRGRhTUJwSEdzSGNNb21adTJwTXdBSXpJN1JoZjd0TU4xdXZHcVdWbXI4ekl0WGlEakVZRW4zdjBnWE1xWDZ5VjBnRzRJWUx1RkllQzRwellJUkV3SUZjRE1fczFSaGtBTV9Ld2RpenRCbXYzN185dnBqYW5JdVdiTHMzQjFwbDNGb2RVdTRrMFVoYTYyZXdmU1QwSXJhSHAxQjcxTHNuQWdpaEF2dHJtTUc2UEZtU1d3VW5OY1A1Sy1Xa0VSdnJyTDVId3JPRTVHVHd3MEhMdUppWldjOUE?oc=5",
-     "t": "Autostrada A1 Margina – Holdea a ajuns la aproape 87% stadiu fizic. Muncitorii rămân pe șantier și în perioada sărbătorilor (foto)",
-     "s": "PRESSALERT.ro",
-     "d": "2026-12-23"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 87,
     "q": "aproape",
@@ -380,7 +380,7 @@
      "d": "2026-12-17"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -441,7 +441,7 @@
      "d": "2026-10-07"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -516,7 +516,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 98,
     "q": "peste",
@@ -552,7 +552,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l1": {
    "videos": [],
@@ -576,7 +576,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l2": {
    "videos": [],
@@ -600,7 +600,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l3": {
    "videos": [],
@@ -624,7 +624,7 @@
      "d": "2026-09-17"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l4": {
    "videos": [],
@@ -648,7 +648,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l5": {
    "videos": [],
@@ -672,7 +672,7 @@
      "d": "2026-07-28"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a6-l6": {
    "videos": [],
@@ -696,7 +696,7 @@
      "d": "2026-12-04"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a7-bp2": {
    "videos": [
@@ -745,6 +745,12 @@
    ],
    "news": [
     {
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVlhpMERqTC1NN0d1Uzk4TVF4LU5lRkFxUG1vN2RPYVV1TWFTVVJvRFh2cUxFQVhYT1FNNWhXZDN6UW5GSjBDb2ZrdFpvRUg0R0lXaS14SWFJQjNjZ1p6bG5xd1dOWWJ5dVc0THZFbDDSAXZBVV95cUxQUE5CQjRDNTJDZWZHVUdxclZYbjF1dEJCZ0pCVzEtRVZXbHk0UHJDNlZnU28zYm12a0l3WHNrYnF6djZmcERvVWVzXzdtSV92M0dKVkpYNVJtYzItSVRpR0p6elNRSTFfZENURkxSbDVlcHVvOUJ3?oc=5",
+     "t": "Autostrada Moldovei A7 ajunge anul acesta doar până la Roman. 30 de kilometri din tronsonul…",
+     "s": "Economica.net",
+     "d": "2026-12-30"
+    },
+    {
      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wX01JOVNwUmNCYkU0Zlc3SW14UFVTRy0xOTdJWUpxc3R5UV9QVGZyejRqdkloMmZYYnAyd2E5WWJrN1doWV9HYVlHYXhNZWlYRndkS0JHQjlYTWVna05nNFRRVEV6R1NrRGpreElFelpZbzNsTExNM0JDaFhjdw?oc=5",
      "t": "Autostrada A7 a fost deschisă între Bacău și Roman Sud. Se circulă neîntrerupt 340 de kilometri de la București",
      "s": "Vremea noua",
@@ -753,17 +759,11 @@
     {
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTFnU29KSHVaMXN3bkdHal85NzFHcWI1eXkwOWtGMFJ6bVlkSmxkWGNSdkx6RHFYdlRQSGgzN04tcEhSd1hMNGlHd0UxZ2dOeDhqWEg3NEtaLTFPcmNRT09DNVprWFdoeGNocHZTdXNCdm11M0VFbEdRaXQ2dGQ1RHpaMDFPVURTNTRjdHdpVGNpNjhfVVVaOUM1bDFJZlZNcUF4aGNUZWFQczA?oc=5",
      "t": "De la Roman la București se circulă pe 340 km de autostradă. Când ajunge A7 în județul Iași?",
-     "s": "Apix.ro",
+     "s": "APIX",
      "d": "2026-12-24"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdVBCaG1kQ2hEN1laVXN3OVRSTzVhUVZnN3h1QVlNcHlWOEVhNF9UMWdWbzkxYVFIN28tM25WY2RJSEtCNV93bzl6dGw2RXhWT2JicXFrVllvWHZnajBCQnFYYWxpeUJkR2VXUGR6MWhTQl84ektCdlQxQzUxcW9XZG1ReGxIZVhCTG1PUEk5UExaa2NITVRGZWg5RTloNDRmakhlUFJyTkNQTkFNMlFmem9BdjNEWUNERW92WFAyMFpOUDJubENKU3dLNkFMdHE3SlJ5WEE5Y3JtRDkxY0JzVXZ5WmdiaEVPYlJZeGk2blBxVFM2YXN5MmdpM3NKVnpfWERZTEZB?oc=5",
-     "t": "VIDEO | S-a deschis Lotul Bacău - Roman Sud de pe A7. 340 km neîntrerupți de la București la Roman Sud",
-     "s": "Economedia",
-     "d": "2026-12-23"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 75,
     "q": "",
@@ -830,19 +830,19 @@
      "d": "2026-12-21"
     },
     {
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUMydzh1cmtNWGJuYXdPMFdGMUlIVWloUE45bXBqbVpPTmZfRmlmdGs3T2RDVGM4QmVSRFJaZk1CR2tTM05vcm1XTy1jajBzRFkxR3pHWDVnMWhjdEhkWXZDb2FXV2ZjNXh1Qy1EQUNtaXBRcTdoUUNibGlMOTV2bXBCQ1lSbUtNdFE4MDV6dW1JOG93RWJlWU1qWm9DWDJyZWFOUnQ0WjEtTl9tNjZtMGhlamtRdFBrb2wwaGdQX0hGN2FxSGRCUlI1WEwxWnhwS3ROdnhn?oc=5",
+     "t": "VIDEO | Ultimele lucrări la nodul rutier Filipești de pe Autostrada A7 Bacău – Pașcani. Se montează parapetul metalic",
+     "s": "Economedia",
+     "d": "2026-12-17"
+    },
+    {
      "u": "https://www.ziarulevenimentul.ro/stiri/moldova/aproape-100-de-milioane-de-euro-blocate-pentru-autostrada-bacau-pa-cani--217604200.html",
      "t": "Aproape 100 de milioane de euro, blocate pentru autostrada Bacău - Pașcani",
      "s": "Ziarul Evenimentul",
      "d": "2026-12-13"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYk12OFQ4MHBGNjUzMDRZWllnWDRRNW9DM0R2SmhZczZSMVBhYXJyX0p1eER5b1ltS085OUtHcVpyS292d2s1X21MeEdaWXR3VDRuT3VWaFc3NGJObEpvVUlyNERWbUpVNlgtMFZRR2FoeG5GbGtnb24tMUIweW9vU3lkV2RLZWZSc1dXcXp0cldtcm5pTEpUSGowWjRiWDJ4bFFYM2o4Q0NIbTZMcDdhVk1ocDFIWXR2cEh2WQ?oc=5",
-     "t": "Autostrada A7 Bacău–Pașcani: 97,1 milioane de euro, suspendate din PNRR pe cererea de plată nr. 6",
-     "s": "Economedia",
-     "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 65,
     "q": "",
@@ -886,7 +886,7 @@
      "d": "2026-12-24"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -930,7 +930,7 @@
      "d": "2026-12-27"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -974,7 +974,7 @@
      "d": "2026-11-05"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1006,7 +1006,7 @@
      "d": "2026-10-22"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-09-19",
     "faza": "atribuire anulată în instanță, ofertele se reevaluează",
@@ -1038,7 +1038,7 @@
      "d": "2026-11-04"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1113,7 +1113,7 @@
      "d": "2026-12-02"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 70,
     "q": "",
@@ -1149,7 +1149,7 @@
      "d": "2026-11-09"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1181,7 +1181,7 @@
      "d": "2026-12-15"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1256,7 +1256,7 @@
      "d": "2026-12-12"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 20,
     "q": "",
@@ -1288,7 +1288,7 @@
      "d": "2026-10-23"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-10-19",
     "faza": "proiectare întârziată: perioada de proiectare (14 luni) expirată la 31 aug. 2026, PTE neaprobat, întârzieri de până la 278 zile; certificat constatator negativ CNIR (retras din SEAP, constatările rămân valabile)",
@@ -1320,7 +1320,7 @@
      "d": "2026-11-21"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1352,7 +1352,7 @@
      "d": "2026-11-10"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1427,7 +1427,7 @@
      "d": "2026-12-22"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 14,
     "q": "",
@@ -1478,7 +1478,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-10-09",
     "faza": "proiectare (diagnostic arheologic; pregătire șantier pe primii 5,5 km, legătura A8–A7)",
@@ -1510,7 +1510,7 @@
      "d": "2026-12-09"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1578,7 +1578,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1639,7 +1639,7 @@
      "d": "2026-12-24"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -1714,7 +1714,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 80,
     "q": "",
@@ -1750,7 +1750,7 @@
      "d": "2026-09-18"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a9-jm": {
    "videos": [],
@@ -1774,7 +1774,7 @@
      "d": "2026-09-18"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z"
+   "checkedAt": "2027-01-02T11:46:34.214Z"
   },
   "a13-l1": {
    "videos": [
@@ -1841,7 +1841,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 29.46,
     "q": "",
@@ -1920,7 +1920,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 60,
     "q": "peste",
@@ -1999,7 +1999,7 @@
      "d": "2026-12-07"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 56.86,
     "q": "",
@@ -2066,26 +2066,26 @@
      "d": "2026-12-29"
     },
     {
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3JIM0dXVGxxeW5RTzhxZlEzaGZHLWFSLXFhV3lpaksySkFsMlE0YmNRMGZfZV9MQXBtYlN3Qm5SbWdoRzdHMkFvNWxrY3BkdXp6TjJWWjVmSXEtOXVTWXRIT3RHaWc1NDkwa21ZQ2ZwaHhfUGMtLXlZd0lJaGdrYllvRTRKbWtXeC0tSi1OeWU1R1NPRGRPdmJJVjZlbTNt?oc=5",
+     "t": "Lotul 4 al Autostrăzii A13 Sibiu-Făgăraș a ajuns la 45% din execuție",
+     "s": "www.goldring.ro",
+     "d": "2026-12-26"
+    },
+    {
      "u": "https://cineconstruieste.ro/autorizatie-de-aproape-12-milioane-lei-pentru-tronsonul-sambata-de-sus-fagaras-al-a13/",
      "t": "Autorizatie de aproape 12 milioane lei pentru tronsonul Sambata de Sus – Fagaras al A13",
      "s": "",
      "d": "2026-12-10"
-    },
-    {
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVB3SnpDQWRMd1NUUFpOWjhpQ2NUTnJMZHdGTG12YWRxRC1FQ0Y1eHVsaERYdGVRX2FaTVgzNUM4NWwzaUVRYVNUdWdlSXJ5NC00anZzaDVHSWpsREtEWlEyV2R3S3d2SnppOEJ0UWpfMmhGQ0o5NHc0SUJZa1BwTC0xdjZzS3NEckU5cUJyQk9IbWFFLVNqQ2YySFZWZw?oc=5",
-     "t": "Autostrada A13, Sambata de Sus – Fagaras: O noua autorizatie de construire",
-     "s": "ARENA Constructiilor",
-     "d": "2026-12-08"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
-    "p": 48.54,
+    "p": 45,
     "q": "",
     "faza": "",
-    "d": "2026-11-27",
-    "s": "CNAIR (Cristian Pistol) via AGERPRES",
-    "u": "https://agerpres.ro/economic/2026/11/27/pistol-autostrada-sibiu---fagaras-avanseaza-pe-toate-cele-patru-loturi-de-68-de-kilometri--1617642",
+    "d": "2026-12-26",
+    "s": "www.goldring.ro",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3JIM0dXVGxxeW5RTzhxZlEzaGZHLWFSLXFhV3lpaksySkFsMlE0YmNRMGZfZV9MQXBtYlN3Qm5SbWdoRzdHMkFvNWxrY3BkdXp6TjJWWjVmSXEtOXVTWXRIT3RHaWc1NDkwa21ZQ2ZwaHhfUGMtLXlZd0lJaGdrYllvRTRKbWtXeC0tSi1OeWU1R1NPRGRPdmJJVjZlbTNt?oc=5",
     "f": 43.3,
     "fd": "2026-10-01",
     "fs": "CESTRIN",
@@ -2112,7 +2112,7 @@
      "d": "2026-10-28"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "d": "2026-10-02",
     "f": 0,
@@ -2148,7 +2148,7 @@
      "d": "2026-11-18"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2223,7 +2223,7 @@
      "d": "2026-12-18"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": 99,
     "q": "",
@@ -2267,7 +2267,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2299,7 +2299,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2331,7 +2331,7 @@
      "d": "2026-12-16"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2361,7 +2361,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2395,7 +2395,7 @@
      "d": "2026-11-28"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
@@ -2429,7 +2429,7 @@
      "d": "2026-11-27"
     }
    ],
-   "checkedAt": "2027-01-01T13:13:17.464Z",
+   "checkedAt": "2027-01-02T11:46:34.214Z",
    "progress": {
     "p": null,
     "q": "",
